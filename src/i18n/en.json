@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Action Real Estate Company",
+    "subtitle": "K.S.C.C.",
+    "tagline": "Building the Future of Real Estate in Kuwait & the GCC",
+    "description": "Since 2004, we deliver comprehensive real estate solutions including development, advisory, project management, and letting services",
+    "cta": "Contact Us",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Action Real Estate Company",
+    "description": "Action Real Estate Company (AREC) was established in 2004 and transformed into a Kuwaiti shareholding closed company in 2005 with a capital of KD 18 million. AREC is a subsidiary of Action Group Holdings Company (AGH).",
+    "description2": "In addition to developing properties, AREC provides real estate advisory, project management and letting services, as well as overseeing the execution of projects design, constructions and operations.",
+    "description3": "The company's real estate assets were originally in retail showrooms, but have steadily diversified into owning and developing commercial, office, mixed-use, residential and hospitality projects throughout the State of Kuwait and the G.C.C.",
+    "stats": {
+      "year": "Year Established",
+      "capital": "Million KD Capital",
+      "projects": "Projects Completed",
+      "years": "Years of Experience"
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To be the leading real estate company in Kuwait and the GCC region, delivering innovative and sustainable real estate solutions that exceed our clients' expectations."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "text": "To provide integrated real estate services with the highest standards of quality and professionalism, focusing on innovation and sustainability in every project we undertake."
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive Real Estate Solutions",
+    "items": {
+      "development": {
+        "title": "Property Development",
+        "description": "Developing diverse real estate projects including commercial, residential, office, and hospitality with the highest quality standards"
+      },
+      "advisory": {
+        "title": "Real Estate Advisory",
+        "description": "Providing specialized consultancy in the Kuwaiti and GCC real estate market to help you make the best decisions"
+      },
+      "management": {
+        "title": "Project Management",
+        "description": "Comprehensive management of real estate projects from planning to delivery, ensuring quality and timeline compliance"
+      },
+      "letting": {
+        "title": "Letting Services",
+        "description": "Professional real estate letting services including marketing, contract management, and rent collection"
+      },
+      "design": {
+        "title": "Design & Construction",
+        "description": "Overseeing the execution of project design, construction, and operations with a specialized team"
+      },
+      "operations": {
+        "title": "Operations Management",
+        "description": "Integrated operational management of buildings and facilities to ensure the highest levels of performance and efficiency"
+      }
+    }
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "Diverse Project Portfolio",
+    "categories": {
+      "all": "All",
+      "commercial": "Commercial",
+      "office": "Office",
+      "mixed": "Mixed-Use",
+      "residential": "Residential",
+      "hospitality": "Hospitality"
+    },
+    "items": {
+      "retail": {
+        "title": "Retail Showrooms",
+        "description": "A collection of retail showrooms in prime locations across Kuwait"
+      },
+      "commercial": {
+        "title": "Commercial Complexes",
+        "description": "Modern commercial complexes meeting the needs of the Kuwaiti market"
+      },
+      "office": {
+        "title": "Office Towers",
+        "description": "Premium office towers in the heart of Kuwait City"
+      },
+      "mixed": {
+        "title": "Mixed-Use Developments",
+        "description": "Integrated projects combining residential, commercial, and entertainment"
+      },
+      "residential": {
+        "title": "Residential Complexes",
+        "description": "Luxury residential complexes offering the highest living standards"
+      },
+      "hospitality": {
+        "title": "Hospitality Projects",
+        "description": "Premium hotels and resorts enhancing Kuwait's hospitality sector"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're Here to Help",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "interest": "Interest Type",
+      "interestOptions": {
+        "buy": "Buy Property",
+        "rent": "Rent Property",
+        "invest": "Real Estate Investment",
+        "consult": "Real Estate Consultation",
+        "other": "Other"
+      },
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "Your message has been sent successfully! We'll get back to you soon."
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "addressText": "Waves Business Centre, Building No. 8, Kuwait Free Trade Zone, P.O. Box 3866 Safat 13039, Kuwait"
+    }
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "welcome": "Welcome to Action Real Estate Company! How can I help you today?",
+    "offline": "The assistant is currently unavailable. Please leave your message and we'll get back to you soon."
+  },
+  "footer": {
+    "description": "Action Real Estate Company - A Kuwaiti shareholding closed company. Providing integrated real estate solutions in Kuwait and the GCC since 2004.",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "followUs": "Follow Us",
+    "rights": "All Rights Reserved",
+    "subsidiary": "A subsidiary of Action Group Holdings Company"
+  },
+  "admin": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "loginBtn": "Sign In",
+    "dashboard": "Dashboard",
+    "totalLeads": "Total Leads",
+    "recentLeads": "Recent Leads",
+    "leadDetails": "Lead Details",
+    "status": "Status",
+    "new": "New",
+    "contacted": "Contacted",
+    "logout": "Logout"
+  }
+}

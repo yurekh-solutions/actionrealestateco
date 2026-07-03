@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vite/
+ffmpeg.zip
+*.zip
+.DS_Store
+.env
+.env.local
