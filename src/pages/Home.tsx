@@ -58,7 +58,6 @@ function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-slate-900/20 via-slate-900/5 to-slate-900/30" />
         <div className="absolute inset-0 bg-gradient-to-r from-blue-950/10 via-transparent to-blue-950/5" />
       </motion.div>
-
       {/* Content */}
       <motion.div style={{ opacity }} className="relative z-10 max-w-5xl mx-auto px-6 text-center">
         {/* Gold line + badge */}
@@ -386,8 +385,8 @@ function PortfolioSection() {
   const industries = [
     { title: 'السكني', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80', desc: 'فلل ومجمعات سكنية فاخرة', count: '+١٢٠ مشروع' },
     { title: 'التجاري', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80', desc: 'أبراج ومكاتب تجارية حديثة', count: '+٨٥ مشروع' },
-    { title: 'الصناعي', img: 'https://images.unsplash.com/photo-1565636192335-b2b807116d5d?w=1200&q=80', desc: 'مناطق صناعية ومستودعات', count: '+٤٠ مشروع' },
-    { title: 'الصحي', img: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1200&q=80', desc: 'مستشفيات ومراكز طبية', count: '+٢٥ مشروع' },
+    { title: 'الصناعي', img: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1200&q=80', desc: 'مناطق صناعية ومستودعات', count: '+٤٠ مشروع' },
+    { title: 'الصحي', img: 'https://images.unsplash.com/photo-1519494026892-50bb111d0cf1?w=1200&q=80', desc: 'مستشفيات ومراكز طبية', count: '+٢٥ مشروع' },
     { title: 'التعليمي', img: 'https://images.unsplash.com/photo-1562774053-701939374585?w=1200&q=80', desc: 'مدارس وجامعات', count: '+٣٠ مشروع' },
     { title: 'الضيافة', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80', desc: 'فنادق ومنتجعات فاخرة', count: '+١٥ مشروع' },
   ]

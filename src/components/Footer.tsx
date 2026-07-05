@@ -92,6 +92,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-sm">© {new Date().getFullYear()} أكشن للعقارات. جميع الحقوق محفوظة.</p>
+          <p className="text-slate-500 text-sm">Designed & Developed by <a href="https://www.yurekh.com/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition-colors">Yurekh Solutions</a></p>
           <div className="flex items-center gap-4">
             <Link to="/privacy" className="text-slate-500 hover:text-blue-400 text-sm transition-colors">سياسة الخصوصية</Link>
             <Link to="/terms" className="text-slate-500 hover:text-blue-400 text-sm transition-colors">الشروط والأحكام</Link>
