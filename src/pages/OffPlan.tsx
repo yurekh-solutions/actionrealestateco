@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Calendar, DollarSign, TrendingUp, CheckCircle2, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function OffPlan() {
+  const { t } = useTranslation()
   const projects = [
     { name: 'أبراج الخليج', location: 'شرق', price: 'من 180,000 د.ك', downPayment: '10%', completion: '2027', roi: '18%', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', features: ['إطلالة بحرية', 'مرافق فاخرة', 'تقسيط مرن'] },
     { name: 'فلل الواحة', location: 'الرميثية', price: 'من 350,000 د.ك', downPayment: '15%', completion: '2026', roi: '15%', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['مسبح خاص', 'حديقة', 'تصميم عصري'] },

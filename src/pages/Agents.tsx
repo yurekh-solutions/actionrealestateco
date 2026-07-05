@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Phone, Mail, MapPin, Star, Award } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Agents() {
+  const { t } = useTranslation()
   const agents = [
     { name: 'محمد العلي', role: 'مدير مبيعات أول', area: 'السالمية', deals: 156, rating: 4.9, img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80', specialty: 'فلل وشقق فاخرة' },
     { name: 'فاطمة السالم', role: 'مستشارة عقارية', area: 'حولي', deals: 132, rating: 4.8, img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80', specialty: 'عقارات تجارية' },

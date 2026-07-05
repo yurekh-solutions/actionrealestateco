@@ -1,13 +1,15 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Shield, FileText, Scale } from 'lucide-react'
 
 export default function Privacy() {
+  const { t } = useTranslation()
   return (
     <>
       <Helmet>
-        <title>سياسة الخصوصية | أكشن للعقارات</title>
+        <title>{t('nav.privacy')} | Action Real Estate</title>
         <meta name="description" content="سياسة الخصوصية لشركة أكشن للعقارات" />
       </Helmet>
 

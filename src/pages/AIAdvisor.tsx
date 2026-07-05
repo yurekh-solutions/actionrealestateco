@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Sparkles, Send, Bot, User } from 'lucide-react'
 
 export default function AIAdvisor() {
+  const { t } = useTranslation()
   const [messages, setMessages] = useState([
     { role: 'bot', content: 'مرحباً! أنا مساعدك العقاري الذكي. كيف يمكنني مساعدتك اليوم؟' }
   ])

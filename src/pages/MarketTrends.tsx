@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { TrendingUp, TrendingDown, BarChart3, DollarSign, Home, Building2, ArrowUpRight, ArrowDownRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function MarketTrends() {
+  const { t } = useTranslation()
   const trends = [
     { area: 'السالمية', type: 'شقق', change: '+8.5%', direction: 'up', avgPrice: '420,000', transactions: 234, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80' },
     { area: 'حولي', type: 'تجاري', change: '+12.3%', direction: 'up', avgPrice: '890,000', transactions: 156, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
@@ -23,7 +25,7 @@ export default function MarketTrends() {
 
   return (
     <>
-      <Helmet><title>اتجاهات السوق | أكشن للعقارات</title><meta name="description" content="تحليل اتجاهات سوق العقارات في الكويت" /></Helmet>
+      <Helmet><title>{t('nav.markettrends')} | Action Real Estate</title><meta name="description" content="تحليل اتجاهات سوق العقارات في الكويت" /></Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0"><video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">

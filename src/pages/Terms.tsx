@@ -1,13 +1,15 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { FileText } from 'lucide-react'
 
 export default function Terms() {
+  const { t } = useTranslation()
   return (
     <>
       <Helmet>
-        <title>الشروط والأحكام | أكشن للعقارات</title>
+        <title>{t('nav.terms')} | Action Real Estate</title>
         <meta name="description" content="الشروط والأحكام لاستخدام خدمات أكشن للعقارات" />
       </Helmet>
 

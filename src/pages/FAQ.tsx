@@ -1,9 +1,11 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import { ChevronDown, Search } from 'lucide-react'
 
 export default function FAQ() {
+  const { t } = useTranslation()
   const [openIndex, setOpenIndex] = useState<number | null>(0)
   const [search, setSearch] = useState('')
 
@@ -25,7 +27,7 @@ export default function FAQ() {
   return (
     <>
       <Helmet>
-        <title>الأسئلة الشائعة | أكشن للعقارات</title>
+        <title>{t('nav.faq')} | Action Real Estate</title>
         <meta name="description" content="إجابات على أكثر الأسئلة شيوعاً حول خدماتنا العقارية" />
       </Helmet>
 

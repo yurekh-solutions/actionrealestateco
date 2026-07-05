@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Search, Phone, Mail, MessageCircle, BookOpen, FileText, HelpCircle, HeadphonesIcon } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function HelpCenter() {
+  const { t } = useTranslation()
   const categories = [
     { icon: BookOpen, title: 'دليل الشراء', desc: 'كل ما تحتاج معرفته عن شراء عقار', articles: 12 },
     { icon: FileText, title: 'دليل البيع', desc: 'خطوات بيع عقارك بأفضل سعر', articles: 8 },
@@ -24,7 +26,7 @@ export default function HelpCenter() {
   return (
     <>
       <Helmet>
-        <title>مركز المساعدة | أكشن للعقارات</title>
+        <title>{t('nav.helpcenter')} | Action Real Estate</title>
         <meta name="description" content="مركز المساعدة والدعم الفني لشركة أكشن للعقارات" />
       </Helmet>
 

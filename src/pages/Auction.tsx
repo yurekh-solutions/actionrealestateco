@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Gavel, Clock, DollarSign, MapPin, Calendar } from 'lucide-react'
 
 export default function Auction() {
+  const { t } = useTranslation()
   const auctions = [
     { title: 'شقة في السالمية', startPrice: '85,000 د.ك', currentBid: '92,000 د.ك', bids: 12, endDate: '20 يونيو 2026', location: 'السالمية', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80', status: 'جاري' },
     { title: 'فيلا في الرميثية', startPrice: '320,000 د.ك', currentBid: '345,000 د.ك', bids: 8, endDate: '22 يونيو 2026', location: 'الرميثية', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', status: 'جاري' },

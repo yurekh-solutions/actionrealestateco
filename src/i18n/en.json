@@ -5,7 +5,24 @@
     "services": "Services",
     "projects": "Projects",
     "contact": "Contact",
-    "admin": "Admin"
+    "admin": "Admin",
+    "properties": "Properties",
+    "luxury": "Luxury Collection",
+    "commercial": "Commercial",
+    "offPlan": "Off-Plan",
+    "land": "Land for Sale",
+    "auction": "Auctions",
+    "developments": "Developments",
+    "blog": "Blog",
+    "careers": "Careers",
+    "team": "Team",
+    "partners": "Partners",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "faq": "FAQ",
+    "areas": "Areas",
+    "investors": "Investors",
+    "news": "News"
   },
   "hero": {
     "title": "Action Real Estate Company",
@@ -13,122 +30,167 @@
     "tagline": "Building the Future of Real Estate in Kuwait & the GCC",
     "description": "Since 2004, we deliver comprehensive real estate solutions including development, advisory, project management, and letting services",
     "cta": "Contact Us",
-    "learnMore": "Learn More"
+    "learnMore": "Learn More",
+    "badge": "Kuwait · Since 2004"
+  },
+  "common": {
+    "since": "Since",
+    "projects": "Projects",
+    "clients": "Clients",
+    "commitment": "Commitment",
+    "yearsExp": "Years of Experience",
+    "exploreProperties": "Explore Properties",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "sendInquiry": "Send Inquiry",
+    "contactNow": "Contact Now",
+    "viewDetails": "View Details",
+    "share": "Share",
+    "print": "Print",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "search": "Search",
+    "filter": "Filter",
+    "sortBy": "Sort by",
+    "all": "All",
+    "residential": "Residential",
+    "commercial": "Commercial",
+    "industrial": "Industrial",
+    "hospitality": "Hospitality",
+    "educational": "Educational",
+    "healthcare": "Healthcare"
   },
   "about": {
-    "title": "About Us",
-    "subtitle": "Action Real Estate Company",
-    "description": "Action Real Estate Company (AREC) was established in 2004 and transformed into a Kuwaiti shareholding closed company in 2005 with a capital of KD 18 million. AREC is a subsidiary of Action Group Holdings Company (AGH).",
-    "description2": "In addition to developing properties, AREC provides real estate advisory, project management and letting services, as well as overseeing the execution of projects design, constructions and operations.",
-    "description3": "The company's real estate assets were originally in retail showrooms, but have steadily diversified into owning and developing commercial, office, mixed-use, residential and hospitality projects throughout the State of Kuwait and the G.C.C.",
+    "pageTitle": "About Us | Action Real Estate",
+    "pageDesc": "Learn about Action Real Estate - A leading Kuwaiti real estate company established in 2004",
+    "heroLabel": "About Us",
+    "heroSubtitle": "Over twenty years of excellence in the Kuwaiti real estate market",
+    "story1": "Action Real Estate (AREC) was established in 2004 as a subsidiary of Action Group Holdings, one of the largest business groups in Kuwait.",
+    "story2": "The company transformed in 2005 into a Kuwaiti shareholding closed company with a capital of KD 18 million.",
+    "story3": "Our real estate assets diversified from commercial showrooms to offices, residential complexes, and hotels.",
     "stats": {
-      "year": "Year Established",
-      "capital": "Million KD Capital",
-      "projects": "Projects Completed",
-      "years": "Years of Experience"
+      "yearsExp": "Years of Experience",
+      "clients": "Clients",
+      "projects": "Projects",
+      "commitment": "Commitment"
     },
-    "vision": {
-      "title": "Our Vision",
-      "text": "To be the leading real estate company in Kuwait and the GCC region, delivering innovative and sustainable real estate solutions that exceed our clients' expectations."
-    },
-    "mission": {
-      "title": "Our Mission",
-      "text": "To provide integrated real estate services with the highest standards of quality and professionalism, focusing on innovation and sustainability in every project we undertake."
+    "visionTitle": "Our Vision",
+    "visionText": "To be the leading real estate company in Kuwait and the region, distinguishing ourselves through innovation and quality.",
+    "missionTitle": "Our Mission",
+    "missionText": "Providing innovative and integrated real estate solutions that meet our clients' aspirations, with the highest standards of quality and transparency.",
+    "valuesLabel": "Our Values",
+    "values": {
+      "integrity": { "title": "Integrity", "desc": "We adhere to the highest standards of transparency and ethics" },
+      "excellence": { "title": "Excellence", "desc": "We always strive to deliver the best in every project" },
+      "innovation": { "title": "Innovation", "desc": "We seek new and innovative solutions" },
+      "sustainability": { "title": "Sustainability", "desc": "We build a sustainable future with responsible practices" },
+      "partnership": { "title": "Partnership", "desc": "Success comes through strong partnerships" },
+      "clientFirst": { "title": "Client First", "desc": "Client satisfaction is our measure of success" }
     }
   },
   "services": {
-    "title": "Our Services",
-    "subtitle": "Comprehensive Real Estate Solutions",
+    "pageTitle": "Our Services | Action Real Estate",
+    "pageDesc": "Comprehensive real estate services including development, investment, sales, and property management",
+    "heroLabel": "Our Services",
+    "heroSubtitle": "We offer a comprehensive range of real estate services designed to meet all your needs",
     "items": {
       "development": {
         "title": "Property Development",
-        "description": "Developing diverse real estate projects including commercial, residential, office, and hospitality with the highest quality standards"
+        "desc": "Developing innovative real estate projects with the highest quality standards and modern design.",
+        "features": ["Modern architectural design", "Global building standards", "Integrated engineering supervision"]
       },
-      "advisory": {
-        "title": "Real Estate Advisory",
-        "description": "Providing specialized consultancy in the Kuwaiti and GCC real estate market to help you make the best decisions"
+      "investment": {
+        "title": "Real Estate Investment",
+        "desc": "Well-studied investment opportunities with rewarding returns in the Kuwaiti real estate market.",
+        "features": ["Comprehensive feasibility studies", "Market analysis", "Rewarding returns"]
+      },
+      "sales": {
+        "title": "Sales & Purchase",
+        "desc": "Professional real estate brokerage services to ensure the best deals.",
+        "features": ["Fair valuation", "Professional negotiation", "Deal completion"]
       },
       "management": {
-        "title": "Project Management",
-        "description": "Comprehensive management of real estate projects from planning to delivery, ensuring quality and timeline compliance"
+        "title": "Property Management",
+        "desc": "Comprehensive property management and maintenance with the latest systems and technologies.",
+        "features": ["Regular maintenance", "Tenant management", "Monthly reports"]
       },
-      "letting": {
-        "title": "Letting Services",
-        "description": "Professional real estate letting services including marketing, contract management, and rent collection"
+      "valuation": {
+        "title": "Property Valuation",
+        "desc": "Accurate and professional property valuation based on comprehensive market studies.",
+        "features": ["Detailed reports", "Certified appraisers", "Comparative analysis"]
       },
-      "design": {
-        "title": "Design & Construction",
-        "description": "Overseeing the execution of project design, construction, and operations with a specialized team"
-      },
-      "operations": {
-        "title": "Operations Management",
-        "description": "Integrated operational management of buildings and facilities to ensure the highest levels of performance and efficiency"
+      "consulting": {
+        "title": "Real Estate Consulting",
+        "desc": "Specialized consulting from an expert team to help with your decisions.",
+        "features": ["Free initial consultation", "Customized plans", "Continuous follow-up"]
       }
-    }
-  },
-  "projects": {
-    "title": "Our Projects",
-    "subtitle": "Diverse Project Portfolio",
-    "categories": {
-      "all": "All",
-      "commercial": "Commercial",
-      "office": "Office",
-      "mixed": "Mixed-Use",
-      "residential": "Residential",
-      "hospitality": "Hospitality"
     },
-    "items": {
-      "retail": {
-        "title": "Retail Showrooms",
-        "description": "A collection of retail showrooms in prime locations across Kuwait"
-      },
-      "commercial": {
-        "title": "Commercial Complexes",
-        "description": "Modern commercial complexes meeting the needs of the Kuwaiti market"
-      },
-      "office": {
-        "title": "Office Towers",
-        "description": "Premium office towers in the heart of Kuwait City"
-      },
-      "mixed": {
-        "title": "Mixed-Use Developments",
-        "description": "Integrated projects combining residential, commercial, and entertainment"
-      },
-      "residential": {
-        "title": "Residential Complexes",
-        "description": "Luxury residential complexes offering the highest living standards"
-      },
-      "hospitality": {
-        "title": "Hospitality Projects",
-        "description": "Premium hotels and resorts enhancing Kuwait's hospitality sector"
-      }
-    }
+    "inquiryLink": "Inquire Now",
+    "ctaButton": "Contact Us Now"
   },
   "contact": {
-    "title": "Contact Us",
-    "subtitle": "We're Here to Help",
-    "form": {
-      "name": "Full Name",
-      "email": "Email Address",
-      "phone": "Phone Number",
-      "interest": "Interest Type",
-      "interestOptions": {
-        "buy": "Buy Property",
-        "rent": "Rent Property",
-        "invest": "Real Estate Investment",
-        "consult": "Real Estate Consultation",
-        "other": "Other"
-      },
-      "message": "Your Message",
-      "submit": "Send Message",
-      "success": "Your message has been sent successfully! We'll get back to you soon."
-    },
+    "pageTitle": "Contact Us | Action Real Estate",
+    "pageDesc": "Contact Action Real Estate. We're here to help you.",
+    "heroLabel": "Contact Us",
+    "heroSubtitle": "We're here to answer your questions and assist you in your real estate journey",
     "info": {
-      "phone": "Phone",
+      "address": { "title": "Address", "value": "Kuwait" },
+      "phone": { "title": "Phone", "value": "22270099" },
+      "email": { "title": "Email", "value": "info@arec.com" },
+      "hours": { "title": "Working Hours", "value": "Sun - Thu: 8:00 AM - 5:00 PM" }
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "subtitle": "We'll get back to you as soon as possible",
+      "name": "Name",
+      "namePlaceholder": "Your full name",
       "email": "Email",
-      "address": "Address",
-      "addressText": "Waves Business Centre, Building No. 8, Kuwait Free Trade Zone, P.O. Box 3866 Safat 13039, Kuwait"
-    }
+      "emailPlaceholder": "email@example.com",
+      "phone": "Phone",
+      "phonePlaceholder": "50000000",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "submit": "Send Message",
+      "success": "Sent successfully"
+    },
+    "whatsapp": "Contact via WhatsApp"
+  },
+  "properties": {
+    "pageTitle": "Properties | Action Real Estate",
+    "pageDesc": "Browse our exclusive collection of properties for sale and rent in Kuwait",
+    "heroLabel": "Our Properties",
+    "heroSubtitle": "Discover our handpicked selection of premium properties across Kuwait",
+    "villa": "Villas",
+    "apartment": "Apartments",
+    "land": "Land",
+    "forSale": "For Sale",
+    "forRent": "For Rent",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "area": "Area",
+    "price": "Price",
+    "location": "Location",
+    "type": "Type",
+    "viewProperty": "View Property"
+  },
+  "footer": {
+    "description": "A leading Kuwaiti real estate company established in 2004. We deliver innovative and integrated real estate solutions to our clients across Kuwait.",
+    "properties": "Properties",
+    "servicesGuides": "Services & Guides",
+    "contactUs": "Contact Us",
+    "workingHours": "Working Hours",
+    "sunThu": "Sun - Thu",
+    "fri": "Friday",
+    "sat": "Saturday",
+    "closed": "Closed",
+    "rights": "All Rights Reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "credit": "Designed & Developed by"
   },
   "chatbot": {
     "title": "AI Assistant",
@@ -136,14 +198,6 @@
     "send": "Send",
     "welcome": "Welcome to Action Real Estate Company! How can I help you today?",
     "offline": "The assistant is currently unavailable. Please leave your message and we'll get back to you soon."
-  },
-  "footer": {
-    "description": "Action Real Estate Company - A Kuwaiti shareholding closed company. Providing integrated real estate solutions in Kuwait and the GCC since 2004.",
-    "quickLinks": "Quick Links",
-    "contactUs": "Contact Us",
-    "followUs": "Follow Us",
-    "rights": "All Rights Reserved",
-    "subsidiary": "A subsidiary of Action Group Holdings Company"
   },
   "admin": {
     "login": "Login",

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
@@ -6,15 +7,16 @@ import Reveal from '../components/Reveal'
 import { MapPin, Bed, Bath, Maximize, Search, Filter } from 'lucide-react'
 
 export default function Properties() {
+  const { t } = useTranslation()
   const [filter, setFilter] = useState('all')
   const [searchTerm, setSearchTerm] = useState('')
 
   const categories = [
-    { key: 'all', label: 'الكل' },
-    { key: 'villa', label: 'فلل' },
-    { key: 'apartment', label: 'شقق' },
-    { key: 'commercial', label: 'تجاري' },
-    { key: 'land', label: 'أراضي' },
+    { key: 'all', label: t('common.all') },
+    { key: 'villa', label: t('properties.villa') || 'Villas' },
+    { key: 'apartment', label: t('properties.apartment') || 'Apartments' },
+    { key: 'commercial', label: t('common.commercial') },
+    { key: 'land', label: t('properties.land') || 'Land' },
   ]
 
   const properties = [
@@ -35,8 +37,8 @@ export default function Properties() {
   return (
     <>
       <Helmet>
-        <title>العقارات | أكشن للعقارات</title>
-        <meta name="description" content="استعرض جميع العقارات المتاحة" />
+        <title>{t('properties.pageTitle')}</title>
+        <meta name="description" content={t('properties.pageDesc')} />
       </Helmet>
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">

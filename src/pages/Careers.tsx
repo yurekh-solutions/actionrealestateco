@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Briefcase, MapPin, Clock, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Careers() {
+  const { t } = useTranslation()
   const jobs = [
     { title: 'مدير مبيعات عقارية', location: 'الكويت', type: 'دوام كامل', department: 'المبيعات' },
     { title: 'مستشار عقاري', location: 'السالمية', type: 'دوام كامل', department: 'الاستشارات' },
@@ -15,8 +17,8 @@ export default function Careers() {
   return (
     <>
       <Helmet>
-        <title>الوظائف | أكشن للعقارات</title>
-        <meta name="description" content="انضم إلى فريق أكشن للعقارات" />
+        <title>{t('nav.careers')} | Action Real Estate</title>
+        <meta name="description" content="Join Action Real Estate team" />
       </Helmet>
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">

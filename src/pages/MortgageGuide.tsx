@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Link } from 'react-router-dom'
 
 export default function MortgageGuide() {
+  const { t } = useTranslation()
   const steps = [
     { title: 'تقييم قدرتك التمويلية', desc: 'احسب قدرتك على السداد الشهري بناءً على دخلك والتزاماتك المالية الحالية.', icon: '💰' },
     { title: 'اختر البنك المناسب', desc: 'نقارن لك عروض التمويل من مختلف البنوك لنحصل على أفضل نسبة أرباح.', icon: '🏦' },

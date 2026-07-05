@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { MapPin, Building, TrendingUp, Home, DollarSign, Star, ArrowLeft } from 'lucide-react'
@@ -17,6 +18,7 @@ const areaData: Record<string, any> = {
 }
 
 export default function AreaDetail() {
+  const { t } = useTranslation()
   const { id } = useParams()
   const area = areaData[id || 'salmiya'] || areaData['salmiya']
 

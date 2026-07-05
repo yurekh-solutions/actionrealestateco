@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Check, ArrowLeft } from 'lucide-react'
@@ -14,6 +15,7 @@ const servicesData: Record<string, any> = {
 }
 
 export default function ServiceDetail() {
+  const { t } = useTranslation()
   const { id } = useParams()
   const service = servicesData[id || 'residential'] || servicesData['residential']
 

@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Play, Maximize2, Home, MapPin } from 'lucide-react'
 
 export default function VirtualTour() {
+  const { t } = useTranslation()
   const tours = [
     { title: 'فيلا فاخرة في السالمية', beds: 5, baths: 4, area: 450, price: '650,000 د.ك', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', location: 'السالمية' },
     { title: 'شقة بانورامية في شرق', beds: 3, baths: 2, area: 200, price: '280,000 د.ك', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80', location: 'شرق' },

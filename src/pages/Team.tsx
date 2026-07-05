@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Linkedin, Mail } from 'lucide-react'
 
 export default function Team() {
+  const { t } = useTranslation()
   const team = [
     { name: 'محمد العلي', role: 'الرئيس التنفيذي', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80' },
     { name: 'فاطمة السالم', role: 'مدير التطوير', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80' },
@@ -16,7 +18,7 @@ export default function Team() {
   return (
     <>
       <Helmet>
-        <title>فريقنا | أكشن للعقارات</title>
+        <title>{t('nav.team')} | Action Real Estate</title>
         <meta name="description" content="تعرف على فريق أكشن للعقارات" />
       </Helmet>
 

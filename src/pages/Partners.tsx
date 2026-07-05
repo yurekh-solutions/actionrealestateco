@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { ExternalLink } from 'lucide-react'
 
 export default function Partners() {
+  const { t } = useTranslation()
   const partners = [
     { name: 'شركة الخليج للتطوير', sector: 'تطوير عقاري', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=300&q=80' },
     { name: 'بنك الكويت الدولي', sector: 'تمويل عقاري', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&q=80' },
@@ -18,7 +20,7 @@ export default function Partners() {
   return (
     <>
       <Helmet>
-        <title>شركاؤنا | أكشن للعقارات</title>
+        <title>{t('nav.partners')} | Action Real Estate</title>
         <meta name="description" content="شركاء النجاح في شركة أكشن للعقارات" />
       </Helmet>
 

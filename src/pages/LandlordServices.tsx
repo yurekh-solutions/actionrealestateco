@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { TrendingUp, Users, FileText, Wrench, DollarSign, Shield } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function LandlordServices() {
+  const { t } = useTranslation()
   const services = [
     { icon: TrendingUp, title: 'تعظيم العائد', desc: 'نساعدك في تحديد أفضل سعر إيجار وتحقيق أعلى عائد على عقارك' },
     { icon: Users, title: 'اختيار المستأجرين', desc: 'نتحقق من خلفية المستأجرين الماليين ونختار الأفضل لعقارك' },

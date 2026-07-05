@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Scale, FileCheck, Shield, Users, BookOpen, AlertTriangle } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function LegalServices() {
+  const { t } = useTranslation()
   const services = [
     { icon: Scale, title: 'مراجعة العقود', desc: 'مراجعة شاملة لجميع عقود البيع والإيجار قبل التوقيع' },
     { icon: FileCheck, title: 'إعداد العقود', desc: 'صياغة عقود قانونية محمية ومعتمدة' },
@@ -16,7 +18,7 @@ export default function LegalServices() {
 
   return (
     <>
-      <Helmet><title>الخدمات القانونية | أكشن للعقارات</title><meta name="description" content="خدمات قانونية عقارية شاملة" /></Helmet>
+      <Helmet><title>{t('nav.legalservices')} | Action Real Estate</title><meta name="description" content="خدمات قانونية عقارية شاملة" /></Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0"><video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1589998059171-988d887df646?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">

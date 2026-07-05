@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Calendar, MapPin, Star, Users } from 'lucide-react'
 
 export default function ShortTermRental() {
+  const { t } = useTranslation()
   const rentals = [
     { title: 'شقة مفروشة فاخرة', location: 'السالمية', price: '45 د.ك/ليلة', rating: 4.9, guests: 4, beds: 2, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80' },
     { title: 'فيلا مع مسبح', location: 'الرميثية', price: '120 د.ك/ليلة', rating: 5.0, guests: 8, beds: 4, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80' },

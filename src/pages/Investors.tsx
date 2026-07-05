@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { TrendingUp, DollarSign, PieChart, FileText, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Investors() {
+  const { t } = useTranslation()
   const opportunities = [
     { title: 'برج سكني في شرق العاصمة', investment: '2.5 مليون د.ك', roi: '18%', duration: '3 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
     { title: 'مجمع تجاري في حولي', investment: '5 مليون د.ك', roi: '22%', duration: '5 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80' },

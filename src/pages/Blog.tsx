@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Calendar, User, ArrowLeft } from 'lucide-react'
 
 export default function Blog() {
+  const { t } = useTranslation()
   const posts = [
     { id: 1, title: 'دليل الاستثمار العقاري في الكويت 2024', category: 'استثمار', date: '١٥ يناير ٢٠٤', author: 'أحمد العلي', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=800&q=80', excerpt: 'كل ما تحتاج معرفته عن الاستثمار العقاري في الكويت...' },
     { id: 2, title: 'أفضل المناطق السكنية في الكويت', category: 'سكني', date: '١٠ يناير ٢٠٢٤', author: 'فاطمة محمد', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80', excerpt: 'استعراض لأفضل المناطق السكنية للعائلات...' },
@@ -17,8 +19,8 @@ export default function Blog() {
   return (
     <>
       <Helmet>
-        <title>المدونة | أكشن للعقارات</title>
-        <meta name="description" content="مقالات ونصائح عقارية" />
+        <title>{t('nav.blog')} | Action Real Estate</title>
+        <meta name="description" content="Real estate articles and tips" />
       </Helmet>
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">

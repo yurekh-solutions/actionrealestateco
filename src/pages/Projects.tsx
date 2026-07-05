@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
@@ -6,14 +7,15 @@ import { MapPin, Calendar, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Projects() {
+  const { t } = useTranslation()
   const [filter, setFilter] = useState('all')
   const categories = [
-    { key: 'all', label: 'الكل' },
-    { key: 'residential', label: 'سكني' },
-    { key: 'commercial', label: 'تجاري' },
-    { key: 'industrial', label: 'صناعي' },
-    { key: 'healthcare', label: 'صحي' },
-    { key: 'education', label: 'تعليمي' },
+    { key: 'all', label: t('common.all') },
+    { key: 'residential', label: t('common.residential') },
+    { key: 'commercial', label: t('common.commercial') },
+    { key: 'industrial', label: t('common.industrial') },
+    { key: 'healthcare', label: t('common.healthcare') },
+    { key: 'education', label: t('common.educational') },
   ]
 
   const projects = [
@@ -33,8 +35,8 @@ export default function Projects() {
   return (
     <>
       <Helmet>
-        <title>مشاريعنا | أكشن للعقارات</title>
-        <meta name="description" content="استعرض مشاريعنا العقارية المتنوعة في الكويت." />
+        <title>{t('projects.pageTitle') || 'Projects | Action Real Estate'}</title>
+        <meta name="description" content={t('projects.pageDesc') || 'Browse our diverse real estate projects in Kuwait'} />
       </Helmet>
 
       {/* Hero */}

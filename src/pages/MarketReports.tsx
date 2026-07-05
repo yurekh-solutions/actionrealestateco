@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { TrendingUp, TrendingDown, BarChart3, DollarSign, Building2, PieChart, ArrowLeft } from 'lucide-react'
 
 export default function MarketReports() {
+  const { t } = useTranslation()
   const reports = [
     { title: 'تقرير السوق العقاري - الربع الأول 2026', date: 'يناير 2026', type: 'ربع سنوي', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80', summary: 'ارتفاع في أسعار العقارات السكنية بنسبة 12% مقارنة بالربع السابق' },
     { title: 'تحليل سوق المكاتب التجارية', date: 'فبراير 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', summary: 'انخفاض في معدلات الشغور بالمكاتب التجارية مع زيادة الطلب' },
@@ -23,7 +25,7 @@ export default function MarketReports() {
   return (
     <>
       <Helmet>
-        <title>تقارير السوق | أكشن للعقارات</title>
+        <title>{t('nav.marketreports')} | Action Real Estate</title>
         <meta name="description" content="تقارير وتحليلات شاملة للسوق العقاري الكويتي" />
       </Helmet>
 

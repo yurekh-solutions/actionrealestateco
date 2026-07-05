@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Calendar, Eye, Tag } from 'lucide-react'
 
 export default function News() {
+  const { t } = useTranslation()
   const news = [
     { title: 'أكشن للعقارات تطلق مشروعاً سكنياً جديداً في السالمية', date: '15 يونيو 2026', category: 'مشاريع', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', excerpt: 'أعلنت شركة أكشن للعقارات عن إطلاق مشروعها السكني الجديد في منطقة السالمية، والذي يضم 120 وحدة سكنية فاخرة.' },
     { title: 'ارتفاع أسعار العقارات في الكويت بنسبة 14% خلال 2026', date: '10 يونيو 2026', category: 'سوق', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80', excerpt: 'كشف تقرير جديد عن ارتفاع ملحوظ في أسعار العقارات بالكويت خلال النصف الأول من عام 2026.' },
@@ -18,7 +20,7 @@ export default function News() {
   return (
     <>
       <Helmet>
-        <title>الأخبار | أكشن للعقارات</title>
+        <title>{t('nav.news')} | Action Real Estate</title>
         <meta name="description" content="آخر أخبار السوق العقاري الكويتي وأخبار شركة أكشن للعقارات" />
       </Helmet>
 

@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Plus, X, Check, Home, MapPin, Maximize2, Bed, Bath, DollarSign } from 'lucide-react'
 
 export default function CompareProperties() {
+  const { t } = useTranslation()
   const [selected, setSelected] = useState([
     { title: 'شقة فاخرة في السالمية', price: '185,000 د.ك', beds: 3, baths: 2, area: 180, location: 'السالمية', type: 'شقة', year: 2023, parking: 2, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80' },
     { title: 'فيلا حديثة في حولي', price: '450,000 د.ك', beds: 5, baths: 4, area: 350, location: 'حولي', type: 'فيلا', year: 2022, parking: 3, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
@@ -30,7 +32,7 @@ export default function CompareProperties() {
   return (
     <>
       <Helmet>
-        <title>مقارنة العقارات | أكشن للعقارات</title>
+        <title>{t('nav.compareproperties')} | Action Real Estate</title>
         <meta name="description" content="قارن بين العقارات واختر الأنسب لك" />
       </Helmet>
 

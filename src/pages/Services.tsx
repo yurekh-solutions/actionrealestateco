@@ -1,24 +1,26 @@
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
+import { useTranslation } from 'react-i18next'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Building2, TrendingUp, Handshake, Wrench, LineChart, Briefcase, ArrowLeft, CheckCircle } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Services() {
+  const { t } = useTranslation()
   const services = [
-    { icon: Building2, title: 'تطوير عقاري', desc: 'تطوير مشاريع عقارية مبتكرة بأعلى معايير الجودة والتصميم الحديث.', features: ['تصميم معماري حديث', 'معايير بناء عالمية', 'إشراف هندسي متكامل'] },
-    { icon: TrendingUp, title: 'استثمار عقاري', desc: 'فرص استثمارية مدروسة مع عوائد مجزية في السوق العقاري الكويتي.', features: ['دراسات جدوى شاملة', 'تحليل السوق', 'عوائد مجزية'] },
-    { icon: Handshake, title: 'بيع وشراء', desc: 'خدمات وسيطة عقارية احترافية لضمان أفضل الصفقات.', features: ['تقييم عادل', 'تفاوض احترافي', 'إتمام الصفقات'] },
-    { icon: Wrench, title: 'إدارة أملاك', desc: 'إدارة شاملة للعقارات وصيانتها بأحدث الأنظمة والتقنيات.', features: ['صيانة دورية', 'إدارة المستأجرين', 'تقارير شهرية'] },
-    { icon: LineChart, title: 'تقييم عقاري', desc: 'تقييم دقيق واحترافي للعقارات بناءً على دراسات سوقية شاملة.', features: ['تقارير مفصلة', 'مقيّمين معتمدين', 'تحليل مقارن'] },
-    { icon: Briefcase, title: 'استشارات عقارية', desc: 'استشارات متخصصة من فريق خبراء لمساعدتكم في قراراتكم.', features: ['استشارة أولية مجانية', 'خطط مخصصة', 'متابعة مستمرة'] },
+    { icon: Building2, title: t('services.items.development.title'), desc: t('services.items.development.desc'), features: t('services.items.development.features', { returnObjects: true }) },
+    { icon: TrendingUp, title: t('services.items.investment.title'), desc: t('services.items.investment.desc'), features: t('services.items.investment.features', { returnObjects: true }) },
+    { icon: Handshake, title: t('services.items.sales.title'), desc: t('services.items.sales.desc'), features: t('services.items.sales.features', { returnObjects: true }) },
+    { icon: Wrench, title: t('services.items.management.title'), desc: t('services.items.management.desc'), features: t('services.items.management.features', { returnObjects: true }) },
+    { icon: LineChart, title: t('services.items.valuation.title'), desc: t('services.items.valuation.desc'), features: t('services.items.valuation.features', { returnObjects: true }) },
+    { icon: Briefcase, title: t('services.items.consulting.title'), desc: t('services.items.consulting.desc'), features: t('services.items.consulting.features', { returnObjects: true }) },
   ]
 
   return (
     <>
       <Helmet>
-        <title>خدماتنا | أكشن للعقارات</title>
-        <meta name="description" content="خدمات عقارية شاملة تشمل التطوير والاستثمار والبيع والشراء وإدارة الأملاك." />
+        <title>{t('services.pageTitle')}</title>
+        <meta name="description" content={t('services.pageDesc')} />
       </Helmet>
 
       {/* Hero */}
@@ -32,13 +34,13 @@ export default function Services() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <span className="text-blue-600 text-xs font-bold tracking-[0.3em] uppercase">خدماتنا</span>
+              <span className="text-blue-600 text-xs font-bold tracking-[0.3em] uppercase">{t('services.heroLabel')}</span>
             </div>
             <h1 className="font-display text-4xl md:text-6xl font-bold text-white mb-6">
               حلول عقارية <span className="text-gold">متكاملة</span>
             </h1>
             <p className="text-white/80 text-lg max-w-3xl leading-relaxed">
-              نقدم مجموعة شاملة من الخدمات العقارية المصممة لتلبية جميع احتياجاتكم
+              {t('services.heroSubtitle')}
             </p>
           </motion.div>
         </div>
@@ -57,7 +59,7 @@ export default function Services() {
                   <h3 className="font-display text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors">{s.title}</h3>
                   <p className="text-slate-500 leading-relaxed mb-6">{s.desc}</p>
                   <div className="space-y-2 mb-6">
-                    {s.features.map((f, j) => (
+                    {(s.features as string[]).map((f: string, j: number) => (
                       <div key={j} className="flex items-center gap-2">
                         <CheckCircle className="w-4 h-4 text-blue-600/60 shrink-0" />
                         <span className="text-slate-500 text-sm">{f}</span>
@@ -65,7 +67,7 @@ export default function Services() {
                     ))}
                   </div>
                   <Link to="/contact" className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 text-sm font-medium transition-colors group/link">
-                    <span>تواصل للاستفسار</span>
+                    <span>{t('services.inquiryLink')}</span>
                     <ArrowLeft className="w-4 h-4 transition-transform group-hover/link:-translate-x-1" />
                   </Link>
                 </motion.div>
@@ -82,9 +84,9 @@ export default function Services() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-6">
               هل تحتاج خدمة <span className="text-gold">مخصصة؟</span>
             </h2>
-            <p className="text-slate-500 text-lg mb-10">تواصل معنا وسنصمم حلاً عقارياً يناسب احتياجاتك</p>
+            <p className="text-slate-500 text-lg mb-10">{t('contact.form.subtitle')}</p>
             <Link to="/contact" className="inline-flex items-center gap-2 px-10 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-full text-base font-bold transition-all duration-500 hover:shadow-2xl hover:shadow-blue-500/30">
-              <span>تواصل معنا الآن</span>
+              <span>{t('services.ctaButton')}</span>
               <ArrowLeft className="w-4 h-4" />
             </Link>
           </Reveal>

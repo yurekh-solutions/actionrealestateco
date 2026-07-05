@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { MapPin, Building2 } from 'lucide-react'
 
 export default function Areas() {
+  const { t } = useTranslation()
   const areas = [
     { name: 'السالمية', properties: 45, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80' },
     { name: 'حولي', properties: 38, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80' },
@@ -20,7 +22,7 @@ export default function Areas() {
   return (
     <>
       <Helmet>
-        <title>المناطق | أكشن للعقارات</title>
+        <title>{t('nav.areas')} | Action Real Estate</title>
         <meta name="description" content="استكشف العقارات حسب المنطقة" />
       </Helmet>
 

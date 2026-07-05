@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { CheckCircle2, ArrowLeft, Download } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function BuyingGuide() {
+  const { t } = useTranslation()
   const steps = [
     { title: 'حدد ميزانيتك', desc: 'قيّم وضعك المالي وحدد الميزانية المناسبة. استخدم حاسبة التمويل العقاري لدينا لتقدير الأقساط الشهرية.', icon: '💰' },
     { title: 'اختر المنطقة', desc: 'ابحث عن المناطق التي تناسب نمط حياتك واحتياجاتك. تعرف على أسعار كل منطقة ومرافقها.', icon: '📍' },

@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Diamond, MapPin, Bed, Bath, Maximize2, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function LuxuryCollection() {
+  const { t } = useTranslation()
   const properties = [
     { title: 'قصر فاخر في شرق', price: '1,200,000 د.ك', beds: 7, baths: 8, area: 800, location: 'شرق', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['مسبح أولمبي', 'سينما خاصة', 'مصعد', 'حديقة'] },
     { title: 'بنتهاوس بانورامي', price: '850,000 د.ك', beds: 5, baths: 6, area: 500, location: 'السالمية', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['إطلالة 360°', 'تراس خاص', 'جاكوزي', 'خدمة فندقية'] },
@@ -17,7 +19,7 @@ export default function LuxuryCollection() {
   return (
     <>
       <Helmet>
-        <title>المجموعة الفاخرة | أكشن للعقارات</title>
+        <title>{t('nav.luxurycollection')} | Action Real Estate</title>
         <meta name="description" content="أفخم العقارات في الكويت - المجموعة الحصرية" />
       </Helmet>
 

@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { ClipboardCheck, Search, AlertTriangle, Camera, FileText, Shield } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function PropertyInspection() {
+  const { t } = useTranslation()
   const checks = [
     { icon: Search, title: 'الفحص البصري', desc: 'فحص شامل للجدران والأسقف والأرضيات والنوافذ' },
     { icon: ClipboardCheck, title: 'فحص الأنظمة', desc: 'اختبار أنظمة الكهرباء والسباكة والتكييف' },

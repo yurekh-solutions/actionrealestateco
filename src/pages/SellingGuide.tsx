@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { CheckCircle2 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function SellingGuide() {
+  const { t } = useTranslation()
   const steps = [
     { title: 'تقييم عقارك', desc: 'نرسل مقيّم متخصص لتحديد القيمة السوقية العادلة لعقارك بناءً على الموقع والحالة وأسعار السوق.', icon: '💎' },
     { title: 'خطة تسويقية', desc: 'نضع خطة تسويقية شاملة تشمل التصوير الاحترافي والجولات الافتراضية والإعلانات المستهدفة.', icon: '📋' },

@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Building2, MapPin, Maximize2, DollarSign, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Commercial() {
+  const { t } = useTranslation()
   const properties = [
     { title: 'مكتب فاخر في أبراج الكويت', price: '450,000 د.ك', area: 250, location: 'شرق', type: 'مكتب', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
     { title: 'محل تجاري في مجمع تجاري', price: '280,000 د.ك', area: 120, location: 'حولي', type: 'محل', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=80' },
@@ -17,7 +19,7 @@ export default function Commercial() {
   return (
     <>
       <Helmet>
-        <title>العقارات التجارية | أكشن للعقارات</title>
+        <title>{t('nav.commercial')} | Action Real Estate</title>
         <meta name="description" content="عقارات تجارية للبيع والإيجار في أفضل مواقع الكويت" />
       </Helmet>
 

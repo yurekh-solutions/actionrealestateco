@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { MapPin, Maximize2, DollarSign, FileText, ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function LandForSale() {
+  const { t } = useTranslation()
   const lands = [
     { title: 'أرض سكنية في صباح السالم', price: '250,000 د.ك', area: 600, location: 'صباح السالم', zone: 'سكني أ', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80' },
     { title: 'أرض تجارية في الشويخ', price: '800,000 د.ك', area: 1000, location: 'الشويخ', zone: 'تجاري', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80' },
@@ -17,7 +19,7 @@ export default function LandForSale() {
   return (
     <>
       <Helmet>
-        <title>أراضي للبيع | أكشن للعقارات</title>
+        <title>{t('nav.landforsale')} | Action Real Estate</title>
         <meta name="description" content="أراضي سكنية وتجارية واستثمارية للبيع في الكويت" />
       </Helmet>
 

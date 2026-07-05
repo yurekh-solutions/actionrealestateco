@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Link } from 'react-router-dom'
 
 export default function RentalGuide() {
+  const { t } = useTranslation()
   const steps = [
     { title: 'حدد متطلباتك', desc: 'حدد الميزانية والموقع المطلوب والمساحة ونوع العقار (شقة، فيلا، مكتب).', icon: '📝' },
     { title: 'ابحث واستكشف', desc: 'تصفح قوائم الإيجار المتاحة واستخدم الفلاتر المتقدمة لتضييق الخيارات.', icon: '🔍' },
@@ -16,7 +18,7 @@ export default function RentalGuide() {
   return (
     <>
       <Helmet>
-        <title>دليل الإيجار | أكشن للعقارات</title>
+        <title>{t('nav.rentalguide')} | Action Real Estate</title>
         <meta name="description" content="دليلك الشامل لاستئجار عقار في الكويت" />
       </Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">

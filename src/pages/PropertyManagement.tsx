@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Key, Wrench, FileText, DollarSign, Users, Shield, BarChart3, Clock } from 'lucide-react'
 
 export default function PropertyManagement() {
+  const { t } = useTranslation()
   const services = [
     { icon: Key, title: 'إدارة الإيجارات', desc: 'إدارة كاملة لعقود الإيجار وتحصيل المستحقات' },
     { icon: Wrench, title: 'الصيانة الدورية', desc: 'صيانة شاملة وطارئة على مدار الساعة' },

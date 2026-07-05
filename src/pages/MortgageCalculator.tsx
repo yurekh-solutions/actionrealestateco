@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Calculator } from 'lucide-react'
 
 export default function MortgageCalculator() {
+  const { t } = useTranslation()
   const [price, setPrice] = useState(500000)
   const [downPayment, setDownPayment] = useState(20)
   const [years, setYears] = useState(20)

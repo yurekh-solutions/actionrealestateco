@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Heart, Leaf, Users, Globe } from 'lucide-react'
 
 export default function CSR() {
+  const { t } = useTranslation()
   const initiatives = [
     { icon: Leaf, title: 'الاستدامة البيئية', desc: 'نلتزم بممارسات بناء مستدامة وصديقة للبيئة في جميع مشاريعنا' },
     { icon: Users, title: 'دعم المجتمع', desc: 'نساهم في تطوير المجتمعات المحلية من خلال مبادرات متنوعة' },

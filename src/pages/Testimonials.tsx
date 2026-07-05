@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Star, Quote } from 'lucide-react'
 
 export default function Testimonials() {
+  const { t } = useTranslation()
   const testimonials = [
     { name: 'عبدالله المطيري', role: 'مستثمر عقاري', text: 'تجربة استثنائية مع أكشن للعقارات. فريق محترف وخدمة راقية من البداية حتى التملك. أنصح بهم بشدة.', rating: 5, img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80' },
     { name: 'نورة السالم', role: 'صاحبة منزل', text: 'ساعدوني في إيجاد منزل أحلامي في السالمية. خدمة عملاء ممتازة ومتابعة مستمرة.', rating: 5, img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&q=80' },
@@ -18,7 +20,7 @@ export default function Testimonials() {
   return (
     <>
       <Helmet>
-        <title>آراء العملاء | أكشن للعقارات</title>
+        <title>{t('nav.testimonials')} | Action Real Estate</title>
         <meta name="description" content="ماذا يقول عملاؤنا عن خدماتنا العقارية" />
       </Helmet>
 

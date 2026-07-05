@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Shield, Home, FileCheck, Heart, Umbrella, AlertTriangle } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function Insurance() {
+  const { t } = useTranslation()
   const plans = [
     { icon: Home, title: 'تأمين الممتلكات', desc: 'حماية شاملة ضد الحرائق والسرقات والكوارث الطبيعية' },
     { icon: Shield, title: 'تأمين المسؤولية', desc: 'حماية ضد المطالبات التعويضية من الآخرين' },

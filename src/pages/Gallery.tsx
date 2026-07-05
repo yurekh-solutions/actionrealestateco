@@ -1,9 +1,11 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import { X, ZoomIn } from 'lucide-react'
 
 export default function Gallery() {
+  const { t } = useTranslation()
   const [filter, setFilter] = useState('الكل')
   const [lightbox, setLightbox] = useState<number | null>(null)
 
@@ -28,7 +30,7 @@ export default function Gallery() {
   return (
     <>
       <Helmet>
-        <title>معرض الصور | أكشن للعقارات</title>
+        <title>{t('nav.gallery')} | Action Real Estate</title>
         <meta name="description" content="معرض صور عقاراتنا ومشاريعنا" />
       </Helmet>
 

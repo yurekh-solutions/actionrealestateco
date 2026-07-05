@@ -1,10 +1,12 @@
 import { useParams, Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { MapPin, Bed, Bath, Maximize, ArrowLeft, Phone, Mail, Share2, Heart } from 'lucide-react'
 
 export default function PropertyDetail() {
+  const { t } = useTranslation()
   const { id } = useParams()
 
   const property = {

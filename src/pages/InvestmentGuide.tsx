@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { Link } from 'react-router-dom'
 
 export default function InvestmentGuide() {
+  const { t } = useTranslation()
   const steps = [
     { title: 'فهم السوق العقاري', desc: 'تعرف على اتجاهات السوق والعوامل المؤثرة في أسعار العقارات بالكويت.', icon: '📊' },
     { title: 'حدد استراتيجية الاستثمار', desc: 'اختر بين الاستثمار طويل المدى (إيجارات) أو قصير المدى (شراء وبيع).', icon: '🎯' },

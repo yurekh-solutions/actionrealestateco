@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
 import { TrendingUp } from 'lucide-react'
 
 export default function ROICalculator() {
+  const { t } = useTranslation()
   const [investment, setInvestment] = useState(500000)
   const [monthlyRent, setMonthlyRent] = useState(2000)
   const [expenses, setExpenses] = useState(500)

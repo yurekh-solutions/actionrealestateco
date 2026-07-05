@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { Calendar, MapPin, Building, CheckCircle2 } from 'lucide-react'
 
 export default function Developments() {
+  const { t } = useTranslation()
   const developments = [
     { name: 'أبراج السالمية', location: 'السالمية', units: 120, completion: '2027', status: 'قيد البناء', progress: 65, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', features: ['مسبح', 'صالة رياضية', 'مواقف تحت الأرض', 'حديقة'] },
     { name: 'فلل الشرق', location: 'شرق', units: 24, completion: '2026', status: 'اكتمل 80%', progress: 80, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['مسبح خاص', 'حديقة', 'غرفة خادمة', 'مصعد'] },
@@ -14,7 +16,7 @@ export default function Developments() {
   return (
     <>
       <Helmet>
-        <title>المشاريع التطويرية | أكشن للعقارات</title>
+        <title>{t('nav.developments')} | Action Real Estate</title>
         <meta name="description" content="مشاريعنا التطويرية الحالية والقادمة" />
       </Helmet>
 

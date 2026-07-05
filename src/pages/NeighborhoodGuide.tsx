@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
 import { MapPin, Star, Building, TreePine, GraduationCap, ShoppingBag } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export default function NeighborhoodGuide() {
+  const { t } = useTranslation()
   const areas = [
     { name: 'السالمية', rating: 4.8, vibe: 'حيوي وتجاري', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80', highlights: ['كورنيش بحري', 'مراكز تسوق', 'مطاعم عالمية'] },
     { name: 'حولي', rating: 4.6, vibe: 'تجاري وسكني', img: 'https://images.unsplash.com/photo-1518684079-3c830d168ffd?w=600&q=80', highlights: ['أسواق شعبية', 'مستشفيات', 'مدارس'] },
@@ -16,7 +18,7 @@ export default function NeighborhoodGuide() {
 
   return (
     <>
-      <Helmet><title>دليل الأحياء | أكشن للعقارات</title><meta name="description" content="تعرف على أحياء ومناطق الكويت" /></Helmet>
+      <Helmet><title>{t('nav.neighborhoodguide')} | Action Real Estate</title><meta name="description" content="تعرف على أحياء ومناطق الكويت" /></Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0"><video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
