@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AREC Website Documentation</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; padding: 40px; max-width: 900px; margin: 0 auto; }
+        h1 { color: #1e40af; font-size: 28px; margin-bottom: 10px; border-bottom: 3px solid #1e40af; padding-bottom: 10px; }
+        h2 { color: #1e3a8a; font-size: 22px; margin-top: 30px; margin-bottom: 15px; background: #eff6ff; padding: 10px 15px; border-left: 4px solid #1e40af; }
+        h3 { color: #1e40af; font-size: 18px; margin-top: 20px; margin-bottom: 10px; }
+        p { margin-bottom: 12px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 14px; }
+        th { background: #1e40af; color: white; padding: 10px; text-align: left; }
+        td { padding: 10px; border: 1px solid #e5e7eb; }
+        tr:nth-child(even) { background: #f9fafb; }
+        strong { color: #1e3a8a; }
+        code { background: #f3f4f6; padding: 2px 6px; border-radius: 3px; font-size: 13px; }
+        .header-box { background: linear-gradient(135deg, #1e40af, #3b82f6); color: white; padding: 30px; border-radius: 10px; margin-bottom: 30px; text-align: center; }
+        .header-box h1 { color: white; border: none; font-size: 32px; }
+        .header-box p { color: rgba(255,255,255,0.9); font-size: 16px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin: 20px 0; }
+        .stat-card { background: #eff6ff; padding: 20px; border-radius: 8px; text-align: center; border: 1px solid #bfdbfe; }
+        .stat-card .number { font-size: 28px; font-weight: bold; color: #1e40af; }
+        .stat-card .label { font-size: 12px; color: #6b7280; margin-top: 5px; }
+        .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #e5e7eb; text-align: center; color: #6b7280; font-size: 12px; }
+        @media print { body { padding: 20px; } .header-box { break-inside: avoid; } table { break-inside: avoid; } }
+    </style>
+</head>
+<body>
+    <div class="header-box">
+        <h1>AREC Website Documentation</h1>
+        <p>Action Real Estate Company - Kuwait</p>
+        <p style="margin-top: 10px; font-size: 14px;">Complete Project Overview & Technical Specifications</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="number">55+</div><div class="label">Total Pages</div></div>
+        <div class="stat-card"><div class="number">70+</div><div class="label">Components</div></div>
+        <div class="stat-card"><div class="number">200+</div><div class="label">Translation Keys</div></div>
+    </div>
+
+    <h2>1. Executive Summary</h2>
+    <p>A premium, bilingual real estate web application built for <strong>Action Real Estate Company (AREC)</strong>, a Kuwaiti shareholding closed company established in <strong>2004</strong> as a subsidiary of <strong>Action Group Holdings</strong> with a capital of <strong>KD 18 million</strong>.</p>
+    <p><strong>Website URL:</strong> actionrealestateco.vercel.app<br>
+    <strong>GitHub:</strong> github.com/yurekh-solutions/actionrealestateco<br>
+    <strong>Developed by:</strong> Yurekh Solutions (www.yurekh.com)</p>
+
+    <h2>2. Technology Stack</h2>
+    <table>
+        <tr><th>Layer</th><th>Technology</th><th>Purpose</th></tr>
+        <tr><td>Framework</td><td>React 18 + TypeScript</td><td>Modern, type-safe UI</td></tr>
+        <tr><td>Build Tool</td><td>Vite</td><td>Ultra-fast bundling</td></tr>
+        <tr><td>Styling</td><td>Tailwind CSS</td><td>Utility-first responsive</td></tr>
+        <tr><td>Animations</td><td>Framer Motion + Lenis</td><td>Premium scroll effects</td></tr>
+        <tr><td>Routing</td><td>React Router v6</td><td>Client-side navigation</td></tr>
+        <tr><td>Backend</td><td>Firebase</td><td>Auth + Firestore DB</td></tr>
+        <tr><td>AI Engine</td><td>Groq API (Llama 3.3)</td><td>AI chatbot & recommendations</td></tr>
+        <tr><td>i18n</td><td>react-i18next</td><td>Arabic/English translation</td></tr>
+    </table>
+
+    <h2>3. AI-Powered Features</h2>
+    <h3>3.1 AI Chatbot</h3>
+    <p><strong>Technology:</strong> Groq API with Llama 3.3 70B Versatile model<br>
+    <strong>Location:</strong> Floating button on all pages<br>
+    <strong>Activation:</strong> Click to open conversation</p>
+    <p><strong>Capabilities:</strong></p>
+    <table>
+        <tr><th>Feature</th><th>Description</th></tr>
+        <tr><td>Service Knowledge</td><td>Answers about AREC's 6 core services</td></tr>
+        <tr><td>Property Info</td><td>Provides property recommendations</td></tr>
+        <tr><td>Contact Support</td><td>Shares phone, email, address</td></tr>
+        <tr><td>Professional Tone</td><td>Arabic responses with expertise</td></tr>
+    </table>
+
+    <h3>3.2 AI Property Recommendations</h3>
+    <p><strong>Activation:</strong> Appears after 15 seconds on site<br>
+    <strong>Display:</strong> Rotating carousel of 6 featured properties</p>
+    <table>
+        <tr><th>Property</th><th>Price</th><th>Bedrooms</th><th>Area</th></tr>
+        <tr><td>Luxury Villa in Salmiya</td><td>KD 450,000</td><td>5</td><td>Salmiya</td></tr>
+        <tr><td>Modern Apartment in Sharq</td><td>KD 185,000</td><td>3</td><td>Sharq</td></tr>
+        <tr><td>Penthouse in Jabriya</td><td>KD 320,000</td><td>4</td><td>Jabriya</td></tr>
+        <tr><td>Investment Apt in Hawally</td><td>KD 125,000</td><td>2</td><td>Hawally</td></tr>
+    </table>
+
+    <h2>4. Authentication System</h2>
+    <h3>4.1 User Authentication</h3>
+    <p><strong>Provider:</strong> Firebase Authentication<br>
+    <strong>Pages:</strong> /login, /register, /dashboard</p>
+    <table>
+        <tr><th>Dashboard Tab</th><th>Function</th></tr>
+        <tr><td>Overview</td><td>Quick stats and recent activity</td></tr>
+        <tr><td>Favorites</td><td>Saved/bookmarked properties</td></tr>
+        <tr><td>Inquiries</td><td>History of submitted inquiries</td></tr>
+        <tr><td>Profile</td><td>Edit personal information</td></tr>
+    </table>
+
+    <h3>4.2 Admin Dashboard</h3>
+    <p><strong>Pages:</strong> /admin (login), /admin/dashboard</p>
+    <table>
+        <tr><th>Feature</th><th>Description</th></tr>
+        <tr><td>Total Leads</td><td>Real-time count of all leads</td></tr>
+        <tr><td>New Leads</td><td>Uncontacted leads needing attention</td></tr>
+        <tr><td>Contacted</td><td>Followed-up leads</td></tr>
+        <tr><td>Lead Details</td><td>Full info modal (name, email, phone, message)</td></tr>
+        <tr><td>Status Management</td><td>Change from New to Contacted</td></tr>
+    </table>
+
+    <h2>5. Lead Generation System</h2>
+    <h3>5.1 Smart Lead Capture Popup</h3>
+    <p><strong>Activation:</strong> Appears after 30 seconds of browsing<br>
+    <strong>Flow:</strong> Intro → Form → Thank You</p>
+    <table>
+        <tr><th>Form Field</th><th>Type</th></tr>
+        <tr><td>Name</td><td>Text input</td></tr>
+        <tr><td>Phone</td><td>Tel input</td></tr>
+        <tr><td>Email</td><td>Email input</td></tr>
+        <tr><td>Interest</td><td>Select (Buy/Rent/Invest/Consult)</td></tr>
+        <tr><td>Budget</td><td>Select (100-200K / 200-500K / 500K+)</td></tr>
+    </table>
+
+    <h3>5.2 Lead Storage (Firebase)</h3>
+    <table>
+        <tr><th>Lead Source</th><th>Trigger</th></tr>
+        <tr><td>Contact Form</td><td>/contact page submission</td></tr>
+        <tr><td>Lead Popup</td><td>30-second timed popup</td></tr>
+        <tr><td>AI Recommendations</td><td>Property inquiry clicks</td></tr>
+        <tr><td>Chatbot</td><td>Conversation inquiries</td></tr>
+    </table>
+
+    <h2>6. Page Architecture (55+ Pages)</h2>
+    <h3>Core Pages</h3>
+    <table>
+        <tr><th>Route</th><th>Page</th><th>Description</th></tr>
+        <tr><td>/</td><td>Home</td><td>Hero video, services, portfolio, CTA</td></tr>
+        <tr><td>/about</td><td>About Us</td><td>Company story, vision, mission</td></tr>
+        <tr><td>/services</td><td>Services</td><td>6 core services with features</td></tr>
+        <tr><td>/projects</td><td>Projects</td><td>Portfolio by sector</td></tr>
+        <tr><td>/contact</td><td>Contact</td><td>Form + contact info</td></tr>
+        <tr><td>/properties</td><td>Properties</td><td>Filterable listings</td></tr>
+    </table>
+
+    <h3>Property Pages</h3>
+    <table>
+        <tr><th>Route</th><th>Page</th></tr>
+        <tr><td>/luxury</td><td>Luxury Collection</td></tr>
+        <tr><td>/commercial</td><td>Commercial Properties</td></tr>
+        <tr><td>/off-plan</td><td>Off-Plan Opportunities</td></tr>
+        <tr><td>/land</td><td>Land for Sale</td></tr>
+        <tr><td>/developments</td><td>New Developments</td></tr>
+        <tr><td>/auction</td><td>Property Auctions</td></tr>
+    </table>
+
+    <h3>Services Pages</h3>
+    <table>
+        <tr><th>Route</th><th>Page</th></tr>
+        <tr><td>/property-management</td><td>Property Management</td></tr>
+        <tr><td>/legal-services</td><td>Legal Services</td></tr>
+        <tr><td>/interior-design</td><td>Interior Design</td></tr>
+        <tr><td>/property-inspection</td><td>Property Inspection</td></tr>
+        <tr><td>/moving</td><td>Moving Services</td></tr>
+        <tr><td>/insurance</td><td>Insurance</td></tr>
+    </table>
+
+    <h3>Guides & Insights</h3>
+    <table>
+        <tr><th>Route</th><th>Page</th></tr>
+        <tr><td>/buying-guide</td><td>Buying Guide</td></tr>
+        <tr><td>/selling-guide</td><td>Selling Guide</td></tr>
+        <tr><td>/rental-guide</td><td>Rental Guide</td></tr>
+        <tr><td>/mortgage-guide</td><td>Mortgage Guide</td></tr>
+        <tr><td>/investment-guide</td><td>Investment Guide</td></tr>
+        <tr><td>/market-reports</td><td>Market Reports</td></tr>
+        <tr><td>/market-trends</td><td>Market Trends</td></tr>
+    </table>
+
+    <h3>Tools & Calculators</h3>
+    <table>
+        <tr><th>Route</th><th>Page</th></tr>
+        <tr><td>/mortgage-calculator</td><td>Mortgage Calculator</td></tr>
+        <tr><td>/roi-calculator</td><td>ROI Calculator</td></tr>
+        <tr><td>/compare</td><td>Compare Properties</td></tr>
+        <tr><td>/virtual-tour</td><td>Virtual Tour</td></tr>
+    </table>
+
+    <h2>7. Navigation System</h2>
+    <p><strong>Smart Navbar:</strong> Transparent on top, solid when scrolled (30px+)</p>
+    <table>
+        <tr><th>Mega Menu</th><th>Items</th></tr>
+        <tr><td>Properties</td><td>All Properties, Luxury, Commercial, Off-Plan, Land, Developments, Auctions, Short-Term</td></tr>
+        <tr><td>Services</td><td>All Services, Management, Legal, Interior Design, Inspection, Moving, Insurance, Tenant, Landlord</td></tr>
+        <tr><td>Insights</td><td>Blog, News, Market Reports, Trends, Guides</td></tr>
+    </table>
+    <p><strong>Language Toggle:</strong> Globe icon switches Arabic/English with automatic RTL/LTR</p>
+
+    <h2>8. Design System</h2>
+    <table>
+        <tr><th>Element</th><th>Style</th></tr>
+        <tr><td>Theme</td><td>Light Premium</td></tr>
+        <tr><td>Background</td><td>White/Slate-50</td></tr>
+        <tr><td>Primary Color</td><td>Blue-600 (Brand)</td></tr>
+        <tr><td>Accent</td><td>Gold (Highlights)</td></tr>
+        <tr><td>Animations</td><td>Framer Motion + Lenis Smooth Scroll</td></tr>
+        <tr><td>Particles</td><td>25 subtle background particles</td></tr>
+        <tr><td>Responsive</td><td>Mobile-first, touch-optimized</td></tr>
+    </table>
+
+    <h2>9. Bilingual Support (i18n)</h2>
+    <table>
+        <tr><th>Section</th><th>Translation Keys</th></tr>
+        <tr><td>Navigation</td><td>24 keys</td></tr>
+        <tr><td>Hero Section</td><td>6 keys</td></tr>
+        <tr><td>Common</td><td>30+ keys</td></tr>
+        <tr><td>About Page</td><td>20+ keys</td></tr>
+        <tr><td>Services</td><td>18+ keys</td></tr>
+        <tr><td>Contact Form</td><td>15+ keys</td></tr>
+        <tr><td>Properties</td><td>15+ keys</td></tr>
+        <tr><td>Footer</td><td>12+ keys</td></tr>
+    </table>
+    <p><strong>Total:</strong> 200+ translation keys across en.json and ar.json</p>
+
+    <h2>10. Core Services by AREC</h2>
+    <table>
+        <tr><th>Service</th><th>Key Features</th></tr>
+        <tr><td>Property Development</td><td>Modern design, global standards, engineering supervision</td></tr>
+        <tr><td>Real Estate Investment</td><td>Feasibility studies, market analysis, rewarding returns</td></tr>
+        <tr><td>Sales & Purchase</td><td>Fair valuation, professional negotiation, deal completion</td></tr>
+        <tr><td>Property Management</td><td>Regular maintenance, tenant management, monthly reports</td></tr>
+        <tr><td>Property Valuation</td><td>Detailed reports, certified appraisers, comparative analysis</td></tr>
+        <tr><td>Real Estate Consulting</td><td>Free consultation, customized plans, continuous follow-up</td></tr>
+    </table>
+
+    <h2>11. Project Sectors</h2>
+    <table>
+        <tr><th>Sector</th><th>Description</th><th>Projects</th></tr>
+        <tr><td>Residential</td><td>Villas and residential complexes</td><td>120+</td></tr>
+        <tr><td>Commercial</td><td>Towers and modern office buildings</td><td>85+</td></tr>
+        <tr><td>Industrial</td><td>Industrial zones and warehouses</td><td>40+</td></tr>
+        <tr><td>Healthcare</td><td>Hospitals and medical centers</td><td>25+</td></tr>
+        <tr><td>Educational</td><td>Schools and universities</td><td>30+</td></tr>
+        <tr><td>Hospitality</td><td>Luxury hotels and resorts</td><td>15+</td></tr>
+    </table>
+
+    <h2>12. Deployment & Infrastructure</h2>
+    <table>
+        <tr><th>Item</th><th>Details</th></tr>
+        <tr><td>Hosting</td><td>Vercel</td></tr>
+        <tr><td>Repository</td><td>GitHub (yurekh-solutions/actionrealestateco)</td></tr>
+        <tr><td>Branch</td><td>main</td></tr>
+        <tr><td>CI/CD</td><td>Automatic deployment on push</td></tr>
+        <tr><td>Domain</td><td>actionrealestateco.vercel.app</td></tr>
+    </table>
+
+    <h2>13. Future Enhancements</h2>
+    <table>
+        <tr><th>Feature</th><th>Priority</th><th>Description</th></tr>
+        <tr><td>Real Property Database</td><td>High</td><td>Connect to live MLS/property database</td></tr>
+        <tr><td>WhatsApp Integration</td><td>High</td><td>Direct messaging from chatbot</td></tr>
+        <tr><td>Email Notifications</td><td>High</td><td>Lead alerts to sales team</td></tr>
+        <tr><td>Property Search API</td><td>Medium</td><td>Advanced filtering with backend</td></tr>
+        <tr><td>User Favorites Sync</td><td>Medium</td><td>Cloud-sync saved properties</td></tr>
+        <tr><td>CRM Integration</td><td>High</td><td>Salesforce/HubSpot lead sync</td></tr>
+        <tr><td>Mobile App</td><td>Medium</td><td>React Native companion app</td></tr>
+    </table>
+
+    <h2>14. Contact Information</h2>
+    <h3>For Client (AREC)</h3>
+    <p><strong>Developer:</strong> Yurekh Solutions<br>
+    <strong>Website:</strong> https://www.yurekh.com/<br>
+    <strong>Repository:</strong> github.com/yurekh-solutions/actionrealestateco</p>
+    
+    <h3>For End Users</h3>
+    <p><strong>Phone:</strong> 22270099<br>
+    <strong>Email:</strong> info@arec.com<br>
+    <strong>Address:</strong> Kuwait<br>
+    <strong>Hours:</strong> Sun-Thu 8:00 AM - 5:00 PM</p>
+
+    <h2>15. Company Background</h2>
+    <p><strong>Action Real Estate Company (AREC)</strong></p>
+    <p>Established: 2004<br>
+    Type: Kuwaiti Shareholding Closed Company<br>
+    Parent: Action Group Holdings<br>
+    Capital: KD 18 Million<br>
+    Focus: Kuwait and GCC real estate market</p>
+    
+    <p><strong>Vision:</strong> To be the leading real estate company in Kuwait and the region, distinguishing through innovation and quality.</p>
+    
+    <p><strong>Mission:</strong> Providing innovative and integrated real estate solutions that meet clients' aspirations, with the highest standards of quality and transparency.</p>
+
+    <p><strong>Core Values:</strong></p>
+    <table>
+        <tr><th>Value</th><th>Description</th></tr>
+        <tr><td>Integrity</td><td>Highest standards of transparency and ethics</td></tr>
+        <tr><td>Excellence</td><td>Strive to deliver the best in every project</td></tr>
+        <tr><td>Innovation</td><td>Seek new and innovative solutions</td></tr>
+        <tr><td>Sustainability</td><td>Build a sustainable future with responsible practices</td></tr>
+        <tr><td>Partnership</td><td>Success comes through strong partnerships</td></tr>
+        <tr><td>Client First</td><td>Client satisfaction is the measure of success</td></tr>
+    </table>
+
+    <div class="footer">
+        <p><strong>Document prepared for client presentation</strong></p>
+        <p>All features are production-ready and deployed</p>
+        <p style="margin-top: 10px;">Generated by Yurekh Solutions - www.yurekh.com</p>
+    </div>
+</body>
+</html>
