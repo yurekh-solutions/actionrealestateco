@@ -177,7 +177,7 @@ export default function Dashboard() {
               <div className="flex gap-3 mt-6">
                 {selectedLead.status === 'new' && (
                   <button onClick={() => { handleStatusChange(selectedLead.id!, 'contacted'); setSelectedLead(null) }}
-                    data-hover className="flex-1 py-3 bg-blue-600 text-white rounded-xl text-sm font-medium hover:bg-blue-500 transition-colors"
+                    data-hover className="flex-1 py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full text-sm font-bold shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all"
                   >
                     تم التواصل
                   </button>

@@ -2,19 +2,22 @@ import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
-import { ExternalLink } from 'lucide-react'
 
 export default function Partners() {
   const { t } = useTranslation()
   const partners = [
-    { name: 'شركة الخليج للتطوير', sector: 'تطوير عقاري', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=300&q=80' },
-    { name: 'بنك الكويت الدولي', sector: 'تمويل عقاري', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&q=80' },
-    { name: 'شركة البناء المتقدم', sector: 'مقاولات', img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=300&q=80' },
-    { name: 'مكتب التصميم المعماري', sector: 'تصميم معماري', img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=300&q=80' },
-    { name: 'شركة التأمين الخليجية', sector: 'تأمين', img: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=300&q=80' },
-    { name: 'مكتب المحاماة الراشد', sector: 'خدمات قانونية', img: 'https://images.unsplash.com/photo-1589998059171-988d887df646?w=300&q=80' },
-    { name: 'شركة إدارة المرافق', sector: 'إدارة مرافق', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=300&q=80' },
-    { name: 'مركز التقييم العقاري', sector: 'تقييم', img: 'https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=300&q=80' },
+    { name: 'مجموعة أكشن القابضة', en: 'Action Group Holdings', sector: 'الشركة الأم', img: '/arec-logo.png' },
+    { name: 'بنك الكويت الوطني', en: 'NBK', sector: 'تمويل عقاري', img: 'https://www.google.com/s2/favicons?domain=nbk.com&sz=128' },
+    { name: 'بيت التمويل الكويتي', en: 'KFH', sector: 'تمويل إسلامي', img: 'https://www.google.com/s2/favicons?domain=kfh.com&sz=128' },
+    { name: 'بنك برقان', en: 'Burgan Bank', sector: 'خدمات مصرفية', img: 'https://www.google.com/s2/favicons?domain=burgan.com&sz=128' },
+    { name: 'بنك الخليج', en: 'Gulf Bank', sector: 'تمويل عقاري', img: 'https://www.google.com/s2/favicons?domain=e-gulfbank.com&sz=128' },
+    { name: 'بنك بوبيان', en: 'Boubyan Bank', sector: 'تمويل إسلامي', img: 'https://www.google.com/s2/favicons?domain=bankboubyan.com&sz=128' },
+    { name: 'بنك وربة', en: 'Warba Bank', sector: 'تمويل إسلامي', img: 'https://www.google.com/s2/favicons?domain=warbabank.com&sz=128' },
+    { name: 'البنك التجاري الكويتي', en: 'CBK', sector: 'خدمات مصرفية', img: 'https://www.google.com/s2/favicons?domain=cbk.com&sz=128' },
+    { name: 'بنك الكويت الدولي', en: 'KIB', sector: 'تمويل عقاري', img: 'https://www.google.com/s2/favicons?domain=kib.com.kw&sz=128' },
+    { name: 'البنك الأهلي الكويتي', en: 'ABK', sector: 'خدمات مصرفية', img: 'https://www.google.com/s2/favicons?domain=abk.com.kw&sz=128' },
+    { name: 'الهيئة العامة للاستثمار', en: 'KIA', sector: 'استثمار', img: 'https://www.google.com/s2/favicons?domain=kia.gov.kw&sz=128' },
+    { name: 'بنك الائتمان الكويتي', en: 'KCB', sector: 'تمويل إسكاني', img: 'https://www.google.com/s2/favicons?domain=kcb.gov.kw&sz=128' },
   ]
 
   return (
@@ -26,7 +29,7 @@ export default function Partners() {
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-50 via-black/30 to-transparent" />
         </div>
@@ -49,15 +52,16 @@ export default function Partners() {
           <StaggerContainer className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {partners.map((p, i) => (
               <StaggerItem key={i}>
-                <motion.div whileHover={{ y: -8 }} className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-lg hover:border-blue-300/30 transition-all duration-500 text-center">
-                  <div className="w-20 h-20 rounded-2xl bg-slate-50 overflow-hidden mx-auto mb-5 flex items-center justify-center">
-                    <img src={p.img} alt={p.name} className="w-full h-full object-cover" />
+                <motion.div whileHover={{ y: -8 }} className="group relative p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:shadow-blue-500/10 hover:border-blue-300/50 transition-all duration-500 text-center overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-b from-blue-50/0 to-blue-50/0 group-hover:from-blue-50/50 group-hover:to-transparent transition-all duration-500 pointer-events-none" />
+                  <div className="relative">
+                    <div className="w-20 h-20 rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 group-hover:ring-blue-300/60 group-hover:bg-white mx-auto mb-5 flex items-center justify-center transition-all duration-500">
+                      <img src={p.img} alt={p.en} loading="lazy" className="w-11 h-11 object-contain grayscale-[30%] opacity-85 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" onError={(e) => { (e.target as HTMLImageElement).style.display = 'none' }} />
+                    </div>
+                    <h3 className="text-lg font-bold text-slate-900 group-hover:text-blue-700 mb-1 transition-colors duration-300">{p.name}</h3>
+                    <p className="text-slate-400 text-[10px] font-semibold tracking-[0.15em] uppercase mb-2">{p.en}</p>
+                    <span className="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-600/80 text-xs font-medium">{p.sector}</span>
                   </div>
-                  <h3 className="text-lg font-bold text-slate-900 mb-2">{p.name}</h3>
-                  <p className="text-blue-600/70 text-sm mb-4">{p.sector}</p>
-                  <button className="inline-flex items-center gap-2 text-slate-500 hover:text-blue-600 text-sm transition-colors">
-                    <ExternalLink className="w-3.5 h-3.5" /> زيارة الموقع
-                  </button>
                 </motion.div>
               </StaggerItem>
             ))}

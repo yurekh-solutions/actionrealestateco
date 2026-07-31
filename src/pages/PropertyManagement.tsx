@@ -33,7 +33,7 @@ export default function PropertyManagement() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>

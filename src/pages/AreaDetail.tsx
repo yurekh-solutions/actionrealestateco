@@ -6,15 +6,15 @@ import { MapPin, Building, TrendingUp, Home, DollarSign, Star, ArrowLeft } from 
 import { Link, useParams } from 'react-router-dom'
 
 const areaData: Record<string, any> = {
-  'salmiya': { name: 'السالمية', nameEn: 'Salmiya', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80', avgPrice: '850 د.ك/م²', growth: '+12%', properties: 45, description: 'منطقة حيوية تقع في قلب محافظة حولي، تتميز بشواطئها الجميلة ومرينا الشهير. تجمع بين الطابع السكني والتجاري.' },
-  'hawally': { name: 'حولي', nameEn: 'Hawally', img: 'https://images.unsplash.com/photo-1518684079-3c830d168ffd?w=1920&q=80', avgPrice: '780 د.ك/م²', growth: '+10%', properties: 38, description: 'منطقة تجارية وسكنية رئيسية، تضم أسواقاً شعبية ومراكز تسوق متنوعة. موقع استراتيجي يربط بين محافظات الكويت.' },
-  'shuwaikh': { name: 'الشويخ', nameEn: 'Shuwaikh', img: 'https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=1920&q=80', avgPrice: '920 د.ك/م²', growth: '+15%', properties: 28, description: 'منطقة صناعية وتجارية متطورة، تضم المنطقة الحرة وميناء الشويخ. وجهة استثمارية مميزة.' },
-  'mubarakiya': { name: 'المباركية', nameEn: 'Mubarakiya', img: 'https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=1920&q=80', avgPrice: '1,100 د.ك/م²', growth: '+18%', properties: 22, description: 'منطقة تاريخية عريقة في قلب العاصمة، تتميز بعمارتها التراثية وأسواقها التقليدية.' },
-  'sharq': { name: 'الشرق', nameEn: 'Sharq', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80', avgPrice: '1,250 د.ك/م²', growth: '+20%', properties: 18, description: 'منطقة تجارية فاخرة على ساحل الخليج العربي، تضم أبراجاً تجارية وسياحية راقية.' },
-  'qibla': { name: 'القبلة', nameEn: 'Qibla', img: 'https://images.unsplash.com/photo-1518684079-3c830d168ffd?w=1920&q=80', avgPrice: '950 د.ك/م²', growth: '+14%', properties: 32, description: 'منطقة ساحلية هادئة تتميز بكورنيش جميل وإطلالات بحرية خلابة.' },
-  'jabriya': { name: 'الجابرية', nameEn: 'Jabriya', img: 'https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=1920&q=80', avgPrice: '820 د.ك/م²', growth: '+11%', properties: 25, description: 'منطقة سكنية هادئة قريبة من الجامعة، مثالية للعائلات والطلاب.' },
-  'romi': { name: 'الرميثية', nameEn: 'Rumaithiya', img: 'https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=1920&q=80', avgPrice: '800 د.ك/م²', growth: '+9%', properties: 30, description: 'منطقة سكنية متطورة في حولي، تتميز بهدوئها وقربها من الخدمات.' },
-  'bneid': { name: 'بنيد القار', nameEn: 'Bneid Al Gar', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80', avgPrice: '1,050 د.ك/م²', growth: '+16%', properties: 20, description: 'منطقة تجارية وسكنية فاخرة على ساحل العاصمة، تضم مشاريع عقارية متميزة.' },
+  'salmiya': { name: 'السالمية', nameEn: 'Salmiya', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=70&auto=format', avgPrice: '850 د.ك/م²', growth: '+12%', properties: 45, description: 'منطقة حيوية تقع في قلب محافظة حولي، تتميز بشواطئها الجميلة ومرينا الشهير. تجمع بين الطابع السكني والتجاري.' },
+  'hawally': { name: 'حولي', nameEn: 'Hawally', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=70&auto=format', avgPrice: '780 د.ك/م²', growth: '+10%', properties: 38, description: 'منطقة تجارية وسكنية رئيسية، تضم أسواقاً شعبية ومراكز تسوق متنوعة. موقع استراتيجي يربط بين محافظات الكويت.' },
+  'shuwaikh': { name: 'الشويخ', nameEn: 'Shuwaikh', img: 'https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=1200&q=70&auto=format', avgPrice: '920 د.ك/م²', growth: '+15%', properties: 28, description: 'منطقة صناعية وتجارية متطورة، تضم المنطقة الحرة وميناء الشويخ. وجهة استثمارية مميزة.' },
+  'mubarakiya': { name: 'المباركية', nameEn: 'Mubarakiya', img: 'https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=1200&q=70&auto=format', avgPrice: '1,100 د.ك/م²', growth: '+18%', properties: 22, description: 'منطقة تاريخية عريقة في قلب العاصمة، تتميز بعمارتها التراثية وأسواقها التقليدية.' },
+  'sharq': { name: 'الشرق', nameEn: 'Sharq', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=70&auto=format', avgPrice: '1,250 د.ك/م²', growth: '+20%', properties: 18, description: 'منطقة تجارية فاخرة على ساحل الخليج العربي، تضم أبراجاً تجارية وسياحية راقية.' },
+  'qibla': { name: 'القبلة', nameEn: 'Qibla', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=70&auto=format', avgPrice: '950 د.ك/م²', growth: '+14%', properties: 32, description: 'منطقة ساحلية هادئة تتميز بكورنيش جميل وإطلالات بحرية خلابة.' },
+  'jabriya': { name: 'الجابرية', nameEn: 'Jabriya', img: 'https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=1200&q=70&auto=format', avgPrice: '820 د.ك/م²', growth: '+11%', properties: 25, description: 'منطقة سكنية هادئة قريبة من الجامعة، مثالية للعائلات والطلاب.' },
+  'romi': { name: 'الرميثية', nameEn: 'Rumaithiya', img: 'https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=1200&q=70&auto=format', avgPrice: '800 د.ك/م²', growth: '+9%', properties: 30, description: 'منطقة سكنية متطورة في حولي، تتميز بهدوئها وقربها من الخدمات.' },
+  'bneid': { name: 'بنيد القار', nameEn: 'Bneid Al Gar', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=70&auto=format', avgPrice: '1,050 د.ك/م²', growth: '+16%', properties: 20, description: 'منطقة تجارية وسكنية فاخرة على ساحل العاصمة، تضم مشاريع عقارية متميزة.' },
 }
 
 export default function AreaDetail() {
@@ -23,10 +23,10 @@ export default function AreaDetail() {
   const area = areaData[id || 'salmiya'] || areaData['salmiya']
 
   const properties = [
-    { title: 'شقة فاخرة في ' + area.name, price: '185,000 د.ك', beds: 3, baths: 2, area: 180, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80', type: 'شقة' },
-    { title: 'فيلا حديثة في ' + area.name, price: '450,000 د.ك', beds: 5, baths: 4, area: 350, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', type: 'فيلا' },
-    { title: 'مكتب تجاري في ' + area.name, price: '320,000 د.ك', beds: 0, baths: 2, area: 200, img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80', type: 'تجاري' },
-    { title: 'بنتهاوس بإطلالة بحرية', price: '580,000 د.ك', beds: 4, baths: 3, area: 280, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80', type: 'بنتهاوس' },
+    { title: 'شقة فاخرة في ' + area.name, price: '185,000 د.ك', beds: 3, baths: 2, area: 180, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=70&auto=format', type: 'شقة' },
+    { title: 'فيلا حديثة في ' + area.name, price: '450,000 د.ك', beds: 5, baths: 4, area: 350, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format', type: 'فيلا' },
+    { title: 'مكتب تجاري في ' + area.name, price: '320,000 د.ك', beds: 0, baths: 2, area: 200, img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70&auto=format', type: 'تجاري' },
+    { title: 'بنتهاوس بإطلالة بحرية', price: '580,000 د.ك', beds: 4, baths: 3, area: 280, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70&auto=format', type: 'بنتهاوس' },
   ]
 
   const stats = [

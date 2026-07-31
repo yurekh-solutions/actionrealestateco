@@ -28,7 +28,7 @@ export default function UserLogin() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-slate-50 px-6 relative overflow-hidden">
       <div className="absolute inset-0">
-        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80" alt="" className="w-full h-full object-cover opacity-5" />
+        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=70&auto=format" alt="" className="w-full h-full object-cover opacity-5" />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-50 via-transparent to-slate-50" />
       </div>
 

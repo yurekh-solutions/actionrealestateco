@@ -2,19 +2,19 @@ import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
 import Reveal, { StaggerContainer, StaggerItem } from '../components/Reveal'
-import { Calendar, Eye, Tag } from 'lucide-react'
+import { Calendar, Eye, Tag, ArrowLeft } from 'lucide-react'
 
 export default function News() {
   const { t } = useTranslation()
   const news = [
-    { title: 'أكشن للعقارات تطلق مشروعاً سكنياً جديداً في السالمية', date: '15 يونيو 2026', category: 'مشاريع', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', excerpt: 'أعلنت شركة أكشن للعقارات عن إطلاق مشروعها السكني الجديد في منطقة السالمية، والذي يضم 120 وحدة سكنية فاخرة.' },
-    { title: 'ارتفاع أسعار العقارات في الكويت بنسبة 14% خلال 2026', date: '10 يونيو 2026', category: 'سوق', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80', excerpt: 'كشف تقرير جديد عن ارتفاع ملحوظ في أسعار العقارات بالكويت خلال النصف الأول من عام 2026.' },
-    { title: 'أكشن للعقارات تفوز بجائزة أفضل شركة عقارية في الكويت', date: '5 يونيو 2026', category: 'جوائز', img: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80', excerpt: 'حصلت الشركة على جائزة أفضل شركة عقارية في الكويت لعام 2026 من مجلة العقارات الدولية.' },
-    { title: 'شراكة استراتيجية مع أكبر المطورين في الشرق الأوسط', date: '1 يونيو 2026', category: 'شراكات', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=80', excerpt: 'وقعت أكشن للعقارات شراكة استراتيجية مع مجموعة التطوير العقارية الرائدة في المنطقة.' },
-    { title: 'إطلاق منصة الذكاء الاصطناعي للتقييم العقاري', date: '25 مايو 2026', category: 'تكنولوجيا', img: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80', excerpt: 'أطلقت الشركة منصة ذكاء اصطناعي متطورة للتقييم العقاري الفوري باستخدام تقنيات التعلم الآلي.' },
-    { title: 'افتتاح مكتب جديد في شرق العاصمة', date: '20 مايو 2026', category: 'توسع', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80', excerpt: 'افتتحت أكشن للعقارات مكتبها الجديد في أبراج شرق العاصمة لتعزيز حضورها في السوق.' },
-    { title: 'دليل المشتري: كيف تختار عقارك الأول في الكويت', date: '15 مايو 2026', category: 'نصائح', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=80', excerpt: 'دليل شامل للمستثمرين الجدد يشرح خطوات شراء العقار الأول في الكويت.' },
-    { title: 'نمو الاستثمار العقاري الأجنبي في الكويت', date: '10 مايو 2026', category: 'سوق', img: 'https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=600&q=80', excerpt: 'تشير البيانات إلى تزايد اهتمام المستثمرين الأجانب بالسوق العقاري الكويتي.' },
+    { title: 'أكشن للعقارات تطلق مشروعاً سكنياً جديداً في السالمية', date: '15 يونيو 2026', category: 'مشاريع', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format', excerpt: 'أعلنت شركة أكشن للعقارات عن إطلاق مشروعها السكني الجديد في منطقة السالمية، والذي يضم 120 وحدة سكنية فاخرة.' },
+    { title: 'ارتفاع أسعار العقارات في الكويت بنسبة 14% خلال 2026', date: '10 يونيو 2026', category: 'سوق', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=70&auto=format', excerpt: 'كشف تقرير جديد عن ارتفاع ملحوظ في أسعار العقارات بالكويت خلال النصف الأول من عام 2026.' },
+    { title: 'أكشن للعقارات تفوز بجائزة أفضل شركة عقارية في الكويت', date: '5 يونيو 2026', category: 'جوائز', img: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=70&auto=format', excerpt: 'حصلت الشركة على جائزة أفضل شركة عقارية في الكويت لعام 2026 من مجلة العقارات الدولية.' },
+    { title: 'شراكة استراتيجية مع أكبر المطورين في الشرق الأوسط', date: '1 يونيو 2026', category: 'شراكات', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=70&auto=format', excerpt: 'وقعت أكشن للعقارات شراكة استراتيجية مع مجموعة التطوير العقارية الرائدة في المنطقة.' },
+    { title: 'إطلاق منصة الذكاء الاصطناعي للتقييم العقاري', date: '25 مايو 2026', category: 'تكنولوجيا', img: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=70&auto=format', excerpt: 'أطلقت الشركة منصة ذكاء اصطناعي متطورة للتقييم العقاري الفوري باستخدام تقنيات التعلم الآلي.' },
+    { title: 'افتتاح مكتب جديد في شرق العاصمة', date: '20 مايو 2026', category: 'توسع', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70&auto=format', excerpt: 'افتتحت أكشن للعقارات مكتبها الجديد في أبراج شرق العاصمة لتعزيز حضورها في السوق.' },
+    { title: 'دليل المشتري: كيف تختار عقارك الأول في الكويت', date: '15 مايو 2026', category: 'نصائح', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=70&auto=format', excerpt: 'دليل شامل للمستثمرين الجدد يشرح خطوات شراء العقار الأول في الكويت.' },
+    { title: 'نمو الاستثمار العقاري الأجنبي في الكويت', date: '10 مايو 2026', category: 'سوق', img: 'https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=600&q=70&auto=format', excerpt: 'تشير البيانات إلى تزايد اهتمام المستثمرين الأجانب بالسوق العقاري الكويتي.' },
   ]
 
   return (
@@ -26,7 +26,7 @@ export default function News() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1504711434969-e33886168d6c?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1504711434969-e33886168d6c?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-50 via-black/30 to-transparent" />
         </div>
@@ -64,7 +64,7 @@ export default function News() {
                     </div>
                     <h3 className="text-lg font-bold text-slate-900 mb-3 line-clamp-2 group-hover:text-blue-600 transition-colors">{n.title}</h3>
                     <p className="text-slate-500 text-sm leading-relaxed">{n.excerpt}</p>
-                    <button className="mt-4 text-blue-600 text-sm hover:underline">اقرأ المزيد ←</button>
+                    <button className="mt-4 inline-flex items-center gap-2 text-blue-600 text-sm font-bold hover:text-blue-700 transition-colors group"><span>اقرأ المزيد</span><ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" /></button>
                   </div>
                 </motion.div>
               </Reveal>

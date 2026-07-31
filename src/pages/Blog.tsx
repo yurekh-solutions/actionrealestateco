@@ -8,12 +8,12 @@ import { Calendar, User, ArrowLeft } from 'lucide-react'
 export default function Blog() {
   const { t } = useTranslation()
   const posts = [
-    { id: 1, title: 'دليل الاستثمار العقاري في الكويت 2024', category: 'استثمار', date: '١٥ يناير ٢٠٤', author: 'أحمد العلي', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=800&q=80', excerpt: 'كل ما تحتاج معرفته عن الاستثمار العقاري في الكويت...' },
-    { id: 2, title: 'أفضل المناطق السكنية في الكويت', category: 'سكني', date: '١٠ يناير ٢٠٢٤', author: 'فاطمة محمد', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80', excerpt: 'استعراض لأفضل المناطق السكنية للعائلات...' },
-    { id: 3, title: 'كيف تختار العقار المناسب؟', category: 'نصائح', date: '٥ يناير ٠٢٤', author: 'خالد السالم', img: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80', excerpt: 'نصائح مهمة لاختيار العقار المثالي...' },
-    { id: 4, title: 'اتجاهات السوق العقاري 2024', category: 'سوق', date: '١ يناير ٢٠٢٤', author: 'نورة العتيبي', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', excerpt: 'تحليل شامل لاتجاهات السوق العقاري...' },
-    { id: 5, title: 'التمويل العقاري: خيارات وحلول', category: 'تمويل', date: '٢٨ ديسمبر ٢٢٣', author: 'محمد الرشيدي', img: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&q=80', excerpt: 'دليل شامل لخيارات التمويل العقاري...' },
-    { id: 6, title: 'صيانة العقار: دليل شامل', category: 'صيانة', date: '٢٥ ديسمبر ٢٠٢٣', author: 'سارة الأحمد', img: 'https://images.unsplash.com/photo-1581578731548-c6423934ef3c?w=800&q=80', excerpt: 'كل ما تحتاج معرفته عن صيانة العقار...' },
+    { id: 1, title: 'دليل الاستثمار العقاري في الكويت 2024', category: 'استثمار', date: '١٥ يناير ٢٠٤', author: 'أحمد العلي', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=700&q=70&auto=format', excerpt: 'كل ما تحتاج معرفته عن الاستثمار العقاري في الكويت...' },
+    { id: 2, title: 'أفضل المناطق السكنية في الكويت', category: 'سكني', date: '١٠ يناير ٢٠٢٤', author: 'فاطمة محمد', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=70&auto=format', excerpt: 'استعراض لأفضل المناطق السكنية للعائلات...' },
+    { id: 3, title: 'كيف تختار العقار المناسب؟', category: 'نصائح', date: '٥ يناير ٠٢٤', author: 'خالد السالم', img: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=700&q=70&auto=format', excerpt: 'نصائح مهمة لاختيار العقار المثالي...' },
+    { id: 4, title: 'اتجاهات السوق العقاري 2024', category: 'سوق', date: '١ يناير ٢٠٢٤', author: 'نورة العتيبي', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format', excerpt: 'تحليل شامل لاتجاهات السوق العقاري...' },
+    { id: 5, title: 'التمويل العقاري: خيارات وحلول', category: 'تمويل', date: '٢٨ ديسمبر ٢٢٣', author: 'محمد الرشيدي', img: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=700&q=70&auto=format', excerpt: 'دليل شامل لخيارات التمويل العقاري...' },
+    { id: 6, title: 'صيانة العقار: دليل شامل', category: 'صيانة', date: '٢٥ ديسمبر ٢٠٢٣', author: 'سارة الأحمد', img: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=700&q=70&auto=format', excerpt: 'كل ما تحتاج معرفته عن صيانة العقار...' },
   ]
 
   return (
@@ -25,7 +25,7 @@ export default function Blog() {
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-50 via-black/30 to-transparent" />
         </div>

@@ -8,12 +8,12 @@ import { Link } from 'react-router-dom'
 export default function MarketTrends() {
   const { t } = useTranslation()
   const trends = [
-    { area: 'السالمية', type: 'شقق', change: '+8.5%', direction: 'up', avgPrice: '420,000', transactions: 234, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80' },
-    { area: 'حولي', type: 'تجاري', change: '+12.3%', direction: 'up', avgPrice: '890,000', transactions: 156, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
-    { area: 'شرق', type: 'فاخر', change: '+15.7%', direction: 'up', avgPrice: '1,250,000', transactions: 89, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80' },
-    { area: 'الجابرية', type: 'شقق', change: '-2.1%', direction: 'down', avgPrice: '350,000', transactions: 178, img: 'https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=600&q=80' },
-    { area: 'الشويخ', type: 'صناعي', change: '+5.4%', direction: 'up', avgPrice: '670,000', transactions: 67, img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80' },
-    { area: 'الرميثية', type: 'فلل', change: '+9.8%', direction: 'up', avgPrice: '780,000', transactions: 112, img: 'https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=600&q=80' },
+    { area: 'السالمية', type: 'شقق', change: '+8.5%', direction: 'up', avgPrice: '420,000', transactions: 234, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=70&auto=format' },
+    { area: 'حولي', type: 'تجاري', change: '+12.3%', direction: 'up', avgPrice: '890,000', transactions: 156, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format' },
+    { area: 'شرق', type: 'فاخر', change: '+15.7%', direction: 'up', avgPrice: '1,250,000', transactions: 89, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=70&auto=format' },
+    { area: 'الجابرية', type: 'شقق', change: '-2.1%', direction: 'down', avgPrice: '350,000', transactions: 178, img: 'https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=600&q=70&auto=format' },
+    { area: 'الشويخ', type: 'صناعي', change: '+5.4%', direction: 'up', avgPrice: '670,000', transactions: 67, img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=70&auto=format' },
+    { area: 'الرميثية', type: 'فلل', change: '+9.8%', direction: 'up', avgPrice: '780,000', transactions: 112, img: 'https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=600&q=70&auto=format' },
   ]
 
   const stats = [
@@ -27,7 +27,7 @@ export default function MarketTrends() {
     <>
       <Helmet><title>{t('nav.markettrends')} | Action Real Estate</title><meta name="description" content="تحليل اتجاهات سوق العقارات في الكويت" /></Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">
-        <div className="absolute inset-0"><video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
+        <div className="absolute inset-0"><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
             <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><span className="text-blue-600 text-xs font-bold tracking-[0.3em] uppercase">اتجاهات السوق</span></div>
@@ -68,7 +68,7 @@ export default function MarketTrends() {
             ))}
           </div>
 
-          <Reveal delay={0.3}><div className="text-center"><Link to="/market-reports" className="inline-block px-8 py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-full font-bold hover:shadow-lg hover:shadow-blue-500/20 transition-all">تقارير السوق الكاملة</Link></div></Reveal>
+          <Reveal delay={0.3}><div className="text-center"><Link to="/market-reports" className="inline-block px-8 py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full font-bold hover:shadow-lg hover:shadow-blue-500/20 transition-all">تقارير السوق الكاملة</Link></div></Reveal>
         </div>
       </section>
     </>

@@ -7,12 +7,12 @@ import { Linkedin, Mail } from 'lucide-react'
 export default function Team() {
   const { t } = useTranslation()
   const team = [
-    { name: 'محمد العلي', role: 'الرئيس التنفيذي', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80' },
-    { name: 'فاطمة السالم', role: 'مدير التطوير', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80' },
-    { name: 'خالد الرشيدي', role: 'مدير الاستثمار', img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80' },
-    { name: 'نورة العتيبي', role: 'مدير المبيعات', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80' },
-    { name: 'أحمد المطيري', role: 'مدير العمليات', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80' },
-    { name: 'سارة الأحمد', role: 'مدير التسويق', img: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&q=80' },
+    { name: 'محمد العلي', role: 'الرئيس التنفيذي', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=70&auto=format' },
+    { name: 'فاطمة السالم', role: 'مدير التطوير', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=70&auto=format' },
+    { name: 'خالد الرشيدي', role: 'مدير الاستثمار', img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=70&auto=format' },
+    { name: 'نورة العتيبي', role: 'مدير المبيعات', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=70&auto=format' },
+    { name: 'أحمد المطيري', role: 'مدير العمليات', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=70&auto=format' },
+    { name: 'سارة الأحمد', role: 'مدير التسويق', img: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&q=70&auto=format' },
   ]
 
   return (
@@ -24,7 +24,7 @@ export default function Team() {
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1600880292203-757bb92b4b73?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1600880292203-757bb92b4b73?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-50 via-black/30 to-transparent" />
         </div>

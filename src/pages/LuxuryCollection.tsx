@@ -8,12 +8,12 @@ import { Link } from 'react-router-dom'
 export default function LuxuryCollection() {
   const { t } = useTranslation()
   const properties = [
-    { title: 'قصر فاخر في شرق', price: '1,200,000 د.ك', beds: 7, baths: 8, area: 800, location: 'شرق', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['مسبح أولمبي', 'سينما خاصة', 'مصعد', 'حديقة'] },
-    { title: 'بنتهاوس بانورامي', price: '850,000 د.ك', beds: 5, baths: 6, area: 500, location: 'السالمية', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['إطلالة 360°', 'تراس خاص', 'جاكوزي', 'خدمة فندقية'] },
-    { title: 'فيلا شاطئية', price: '980,000 د.ك', beds: 6, baths: 7, area: 650, location: 'القبلة', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', features: ['وصول مباشر للبحر', 'مسبح إنفينيتي', 'شرفة بحرية', 'غرف خدم'] },
-    { title: 'شقة سوبر ديلوكس', price: '650,000 د.ك', beds: 4, baths: 5, area: 380, location: 'حولي', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80', features: ['تصميم إيطالي', 'مطبخ ذكي', 'نظام أمني', 'مواقف VIP'] },
-    { title: 'فيلا مودرن', price: '1,500,000 د.ك', beds: 8, baths: 10, area: 1000, location: 'الرميثية', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80', features: ['ملعب تنس', 'صالة رياضية', 'ساونا', 'مرآب 6 سيارات'] },
-    { title: 'قصر كلاسيكي', price: '2,000,000 د.ك', beds: 10, baths: 12, area: 1200, location: 'بنيد القار', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80', features: ['قاعة استقبال', 'مجلس ديوانية', 'حديقة ورد', 'نوافير'] },
+    { title: 'قصر فاخر في شرق', price: '1,200,000 د.ك', beds: 7, baths: 8, area: 800, location: 'شرق', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format', features: ['مسبح أولمبي', 'سينما خاصة', 'مصعد', 'حديقة'] },
+    { title: 'بنتهاوس بانورامي', price: '850,000 د.ك', beds: 5, baths: 6, area: 500, location: 'السالمية', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format', features: ['إطلالة 360°', 'تراس خاص', 'جاكوزي', 'خدمة فندقية'] },
+    { title: 'فيلا شاطئية', price: '980,000 د.ك', beds: 6, baths: 7, area: 650, location: 'القبلة', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format', features: ['وصول مباشر للبحر', 'مسبح إنفينيتي', 'شرفة بحرية', 'غرف خدم'] },
+    { title: 'شقة سوبر ديلوكس', price: '650,000 د.ك', beds: 4, baths: 5, area: 380, location: 'حولي', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=70&auto=format', features: ['تصميم إيطالي', 'مطبخ ذكي', 'نظام أمني', 'مواقف VIP'] },
+    { title: 'فيلا مودرن', price: '1,500,000 د.ك', beds: 8, baths: 10, area: 1000, location: 'الرميثية', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=70&auto=format', features: ['ملعب تنس', 'صالة رياضية', 'ساونا', 'مرآب 6 سيارات'] },
+    { title: 'قصر كلاسيكي', price: '2,000,000 د.ك', beds: 10, baths: 12, area: 1200, location: 'بنيد القار', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=700&q=70&auto=format', features: ['قاعة استقبال', 'مجلس ديوانية', 'حديقة ورد', 'نوافير'] },
   ]
 
   return (
@@ -25,7 +25,7 @@ export default function LuxuryCollection() {
 
       <section className="relative h-[60vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>

@@ -11,18 +11,18 @@ export default function Gallery() {
 
   const categories = ['الكل', 'شقق', 'فلل', 'تجاري', 'ديكورات', 'مشاريع']
   const images = [
-    { src: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80', cat: 'فلل', title: 'فيلا حديثة' },
-    { src: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', cat: 'فلل', title: 'فيلا فاخرة' },
-    { src: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', cat: 'شقق', title: 'شقة بانورامية' },
-    { src: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80', cat: 'تجاري', title: 'مكتب عصري' },
-    { src: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80', cat: 'شقق', title: 'شقة عائلية' },
-    { src: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', cat: 'مشاريع', title: 'برج تجاري' },
-    { src: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', cat: 'فلل', title: 'فيلا مع مسبح' },
-    { src: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=800&q=80', cat: 'تجاري', title: 'مجمع تجاري' },
-    { src: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80', cat: 'مشاريع', title: 'مشروع سكني' },
-    { src: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80', cat: 'فلل', title: 'فيلا عصرية' },
-    { src: 'https://images.unsplash.com/photo-1560448075-cbc16bb4af8e?w=800&q=80', cat: 'ديكورات', title: 'تصميم داخلي' },
-    { src: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80', cat: 'ديكورات', title: 'ديكور فاخر' },
+    { src: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=70&auto=format', cat: 'فلل', title: 'فيلا حديثة' },
+    { src: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format', cat: 'فلل', title: 'فيلا فاخرة' },
+    { src: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format', cat: 'شقق', title: 'شقة بانورامية' },
+    { src: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=70&auto=format', cat: 'تجاري', title: 'مكتب عصري' },
+    { src: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=700&q=70&auto=format', cat: 'شقق', title: 'شقة عائلية' },
+    { src: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format', cat: 'مشاريع', title: 'برج تجاري' },
+    { src: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format', cat: 'فلل', title: 'فيلا مع مسبح' },
+    { src: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=700&q=70&auto=format', cat: 'تجاري', title: 'مجمع تجاري' },
+    { src: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&q=70&auto=format', cat: 'مشاريع', title: 'مشروع سكني' },
+    { src: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=70&auto=format', cat: 'فلل', title: 'فيلا عصرية' },
+    { src: 'https://images.unsplash.com/photo-1560448075-cbc16bb4af8e?w=700&q=70&auto=format', cat: 'ديكورات', title: 'تصميم داخلي' },
+    { src: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700&q=70&auto=format', cat: 'ديكورات', title: 'ديكور فاخر' },
   ]
 
   const filtered = filter === 'الكل' ? images : images.filter(img => img.cat === filter)
@@ -36,7 +36,7 @@ export default function Gallery() {
 
       <section className="relative h-[45vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
@@ -58,7 +58,7 @@ export default function Gallery() {
           <div className="flex flex-wrap gap-3 mb-10 justify-center">
             {categories.map(c => (
               <button key={c} onClick={() => setFilter(c)}
-                className={`px-5 py-2 rounded-full text-sm font-bold transition-all ${filter === c ? 'bg-gradient-to-r from-blue-500 to-blue-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}`}>
+                className={`px-5 py-2 rounded-full text-sm font-bold transition-all ${filter === c ? 'bg-gradient-to-r from-slate-900 to-blue-600 text-white shadow-lg shadow-blue-500/30 scale-105' : 'bg-white text-slate-600 border border-slate-200 hover:border-blue-400 hover:text-blue-600 shadow-sm'}`}>
                 {c}
               </button>
             ))}

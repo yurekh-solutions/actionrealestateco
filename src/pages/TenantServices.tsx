@@ -9,9 +9,9 @@ export default function TenantServices() {
   const { t } = useTranslation()
   const services = [
     { icon: Search, title: 'ابحث عن عقار', desc: 'تصفح مئات العقارات المتاحة للإيجار مع فلاتر بحث متقدمة' },
-    { icon: Home, title: 'معاينة العقار', desc: 'احجز معاينة مجانية في الوقت المناسب لك مع مستشار متخصص' },
+    { icon: Home, title: 'معاينة العقار', desc: 'احجز معاينة في الوقت المناسب لك مع مستشار متخصص' },
     { icon: FileText, title: 'عقد إيجار شفاف', desc: 'عقود إيجار واضحة ومحمية قانونياً مع شروط عادلة' },
-    { icon: Wrench, title: 'صيانة مجانية', desc: 'خدمات صيانة شاملة خلال فترة الإيجار على حساب المالك' },
+    { icon: Wrench, title: 'صيانة شاملة', desc: 'خدمات صيانة شاملة خلال فترة الإيجار على حساب المالك' },
     { icon: Shield, title: 'حماية المستأجر', desc: 'حقوقك محمية بالكامل وفق قوانين الإيجار الكويتية' },
     { icon: Phone, title: 'دعم مستمر', desc: 'فريق دعم متاح لمساعدتك في أي مشكلة خلال فترة إقامتك' },
   ]
@@ -20,7 +20,7 @@ export default function TenantServices() {
     <>
       <Helmet><title>{t('nav.tenantservices')} | Action Real Estate</title><meta name="description" content="خدمات متكاملة للمستأجرين" /></Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">
-        <div className="absolute inset-0"><video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1560448075-cbc16bb4af8e?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1560448075-cbc16bb4af8e?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
+        <div className="absolute inset-0"><img src="https://images.unsplash.com/photo-1560448075-cbc16bb4af8e?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
             <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><span className="text-blue-600 text-xs font-bold tracking-[0.3em] uppercase">خدمات المستأجرين</span></div>
@@ -44,7 +44,7 @@ export default function TenantServices() {
           </div>
           <Reveal delay={0.3}>
             <div className="mt-12 text-center">
-              <Link to="/properties" className="inline-block px-8 py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-full font-bold hover:shadow-lg hover:shadow-blue-500/20 transition-all">تصفح عقارات الإيجار</Link>
+              <Link to="/properties" className="inline-block px-8 py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full font-bold hover:shadow-lg hover:shadow-blue-500/20 transition-all">تصفح عقارات الإيجار</Link>
             </div>
           </Reveal>
         </div>

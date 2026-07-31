@@ -14,7 +14,7 @@ export default function BlogDetail() {
     category: 'استثمار',
     date: '١٥ يناير ٢٢٤',
     author: 'أحمد العلي',
-    img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=80',
+    img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=900&q=70&auto=format',
     content: `
       <p>يعد الاستثمار العقاري من أفضل الخيارات الاستثمارية في الكويت، حيث يوفر عوائد مجزية على المدى الطويل.</p>
       <h2>لماذا الاستثمار العقاري في الكويت؟</h2>

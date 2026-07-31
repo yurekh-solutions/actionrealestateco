@@ -34,7 +34,7 @@ export default function Contact() {
       {/* Hero */}
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=1920&q=80" alt="تواصل معنا" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=70&auto=format" alt="تواصل معنا" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
@@ -94,7 +94,7 @@ export default function Contact() {
                     <label className="block text-blue-600/70 text-xs font-bold tracking-wider uppercase mb-2">{t('contact.form.message')}</label>
                     <textarea required rows={5} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} className="glass-input w-full resize-none" placeholder={t('contact.form.messagePlaceholder')} />
                   </div>
-                  <button type="submit" className="w-full py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-xl text-base font-bold flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-500">
+                  <button type="submit" className="w-full py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl text-base font-bold flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-500">
                     {sent ? t('contact.form.success') : (<><Send className="w-4 h-4" /><span>{t('contact.form.submit')}</span></>)}
                   </button>
                 </form>

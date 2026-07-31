@@ -7,12 +7,12 @@ import { TrendingUp, TrendingDown, BarChart3, DollarSign, Building2, PieChart, A
 export default function MarketReports() {
   const { t } = useTranslation()
   const reports = [
-    { title: 'تقرير السوق العقاري - الربع الأول 2026', date: 'يناير 2026', type: 'ربع سنوي', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80', summary: 'ارتفاع في أسعار العقارات السكنية بنسبة 12% مقارنة بالربع السابق' },
-    { title: 'تحليل سوق المكاتب التجارية', date: 'فبراير 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', summary: 'انخفاض في معدلات الشغور بالمكاتب التجارية مع زيادة الطلب' },
-    { title: 'نظرة عامة على السوق العقاري الكويتي', date: 'مارس 2026', type: 'سنوي', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80', summary: 'نمو شامل في جميع قطاعات السوق العقاري مع توقعات إيجابية' },
-    { title: 'تقرير المناطق الناشئة', date: 'أبريل 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1518684079-3c830d168ffd?w=600&q=80', summary: 'فرص استثمارية واعدة في المناطق الجديدة بالكويت' },
-    { title: 'تقرير العقارات الفاخرة', date: 'مايو 2026', type: 'ربع سنوي', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80', summary: 'زيادة الطلب على العقارات الفاخرة بنسبة 25% في 2026' },
-    { title: 'تحليل أسعار الأراضي', date: 'يونيو 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80', summary: 'استقرار في أسعار الأراضي مع فرص في المناطق الجنوبية' },
+    { title: 'تقرير السوق العقاري - الربع الأول 2026', date: 'يناير 2026', type: 'ربع سنوي', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=70&auto=format', summary: 'ارتفاع في أسعار العقارات السكنية بنسبة 12% مقارنة بالربع السابق' },
+    { title: 'تحليل سوق المكاتب التجارية', date: 'فبراير 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format', summary: 'انخفاض في معدلات الشغور بالمكاتب التجارية مع زيادة الطلب' },
+    { title: 'نظرة عامة على السوق العقاري الكويتي', date: 'مارس 2026', type: 'سنوي', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=70&auto=format', summary: 'نمو شامل في جميع قطاعات السوق العقاري مع توقعات إيجابية' },
+    { title: 'تقرير المناطق الناشئة', date: 'أبريل 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=70&auto=format', summary: 'فرص استثمارية واعدة في المناطق الجديدة بالكويت' },
+    { title: 'تقرير العقارات الفاخرة', date: 'مايو 2026', type: 'ربع سنوي', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70&auto=format', summary: 'زيادة الطلب على العقارات الفاخرة بنسبة 25% في 2026' },
+    { title: 'تحليل أسعار الأراضي', date: 'يونيو 2026', type: 'تحليل', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70&auto=format', summary: 'استقرار في أسعار الأراضي مع فرص في المناطق الجنوبية' },
   ]
 
   const marketStats = [
@@ -31,7 +31,7 @@ export default function MarketReports() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-50 via-black/30 to-transparent" />
         </div>

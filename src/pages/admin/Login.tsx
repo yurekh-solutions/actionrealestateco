@@ -64,7 +64,7 @@ export default function Login() {
             type="submit"
             disabled={loading}
             data-hover
-            className="w-full py-3.5 bg-blue-600 text-white rounded-xl font-medium hover:bg-blue-500 transition-all duration-300 disabled:opacity-50"
+            className="w-full py-3.5 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full font-bold shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 hover:scale-[1.02] transition-all duration-300 disabled:opacity-50"
           >
             {loading ? 'جاري الدخول...' : 'دخول'}
           </button>

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
 import Reveal from '../components/Reveal'
-import { MapPin, Bed, Bath, Maximize, Search, Filter } from 'lucide-react'
+import { MapPin, Bed, Bath, Maximize, Search, Filter, ArrowLeft } from 'lucide-react'
 
 export default function Properties() {
   const { t } = useTranslation()
@@ -20,12 +20,12 @@ export default function Properties() {
   ]
 
   const properties = [
-    { id: 1, title: 'فيلا فاخرة في المسيلة', category: 'villa', location: 'المسيلة', price: '٨٥٠,٠٠٠', beds: 5, baths: 6, area: '٤٥٠', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80' },
-    { id: 2, title: 'شقة مطلة على البحر', category: 'apartment', location: 'السالمية', price: '٣٠,٠٠٠', beds: 3, baths: 3, area: '١٨٠', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80' },
-    { id: 3, title: 'مكتب تجاري في شرق', category: 'commercial', location: 'شرق', price: '٥٥٠,٠٠٠', beds: 0, baths: 2, area: '٢٢٠', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80' },
-    { id: 4, title: 'أرض سكنية في بيان', category: 'land', location: 'بيان', price: '٤٢٠,٠٠٠', beds: 0, baths: 0, area: '٦٠٠', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80' },
-    { id: 5, title: 'فيلا حديثة في حطين', category: 'villa', location: 'حطين', price: '٩٢٠,٠٠٠', beds: 6, baths: 7, area: '٥٢٠', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80' },
-    { id: 6, title: 'شقة فاخرة في حولي', category: 'apartment', location: 'حولي', price: '٢٨٠,٠٠٠', beds: 2, baths: 2, area: '١٤٠', img: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80' },
+    { id: 1, title: 'فيلا فاخرة في المسيلة', category: 'villa', location: 'المسيلة', price: '٨٥٠,٠٠٠', beds: 5, baths: 6, area: '٤٥٠', img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format' },
+    { id: 2, title: 'شقة مطلة على البحر', category: 'apartment', location: 'السالمية', price: '٣٠,٠٠٠', beds: 3, baths: 3, area: '١٨٠', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format' },
+    { id: 3, title: 'مكتب تجاري في شرق', category: 'commercial', location: 'شرق', price: '٥٥٠,٠٠٠', beds: 0, baths: 2, area: '٢٢٠', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format' },
+    { id: 4, title: 'أرض سكنية في بيان', category: 'land', location: 'بيان', price: '٤٢٠,٠٠٠', beds: 0, baths: 0, area: '٦٠٠', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&q=70&auto=format' },
+    { id: 5, title: 'فيلا حديثة في حطين', category: 'villa', location: 'حطين', price: '٩٢٠,٠٠٠', beds: 6, baths: 7, area: '٥٢٠', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=70&auto=format' },
+    { id: 6, title: 'شقة فاخرة في حولي', category: 'apartment', location: 'حولي', price: '٢٨٠,٠٠٠', beds: 2, baths: 2, area: '١٤٠', img: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=700&q=70&auto=format' },
   ]
 
   const filtered = properties.filter(p => {
@@ -43,7 +43,7 @@ export default function Properties() {
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
@@ -79,10 +79,10 @@ export default function Properties() {
                   <button
                     key={cat.key}
                     onClick={() => setFilter(cat.key)}
-                    className={`px-6 py-3 rounded-xl text-sm font-medium transition-all duration-500 ${
+                    className={`px-6 py-3 rounded-xl text-sm font-bold transition-all duration-500 ${
                       filter === cat.key
-                        ? 'bg-blue-50 text-blue-600 border border-blue-200'
-                        : 'glass-card text-slate-500 hover:text-slate-900'
+                        ? 'bg-gradient-to-r from-slate-900 to-blue-600 text-white shadow-lg shadow-blue-500/30 scale-105'
+                        : 'bg-white text-slate-600 border border-slate-200 hover:border-blue-400 hover:text-blue-600 shadow-sm'
                     }`}
                   >
                     {cat.label}
@@ -92,7 +92,7 @@ export default function Properties() {
             </div>
           </Reveal>
 
-          <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             <AnimatePresence mode="popLayout">
               {filtered.map((p, i) => (
                 <motion.div
@@ -104,27 +104,93 @@ export default function Properties() {
                   transition={{ duration: 0.4, delay: i * 0.05 }}
                 >
                   <Link to={`/properties/${p.id}`}>
-                    <motion.div whileHover={{ y: -8 }} className="group rounded-2xl glass-card overflow-hidden hover:border-blue-300/30 transition-all duration-700">
-                      <div className="relative h-64 overflow-hidden">
-                        <img src={p.img} alt={p.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
-                        <div className="absolute top-4 right-4 px-3 py-1.5 bg-blue-500/90 backdrop-blur-sm rounded-full text-xs font-bold text-white">
-                          {categories.find(c => c.key === p.category)?.label}
+                    <motion.div 
+                      whileHover={{ y: -12 }} 
+                      className="group rounded-3xl overflow-hidden bg-white shadow-lg hover:shadow-2xl border-2 border-slate-200 hover:border-blue-300 transition-all duration-700 h-full flex flex-col"
+                    >
+                      {/* Image Section */}
+                      <div className="relative aspect-[4/3] overflow-hidden">
+                        <img 
+                          src={p.img} 
+                          alt={p.title} 
+                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
+                          loading="lazy"
+                        />
+                        {/* Enhanced gradient overlay */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-slate-900/10 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-500" />
+                        
+                        {/* Category badge */}
+                        <div className="absolute top-4 right-4">
+                          <span className="px-4 py-2 bg-blue-500 text-white text-xs font-bold rounded-full backdrop-blur-sm shadow-lg">
+                            {categories.find(c => c.key === p.category)?.label}
+                          </span>
+                        </div>
+
+                        {/* Hover overlay with property stats */}
+                        <div className="absolute inset-0 bg-slate-900/90 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
+                          <div className="text-center px-6">
+                            <div className="flex items-center justify-center gap-6 mb-4">
+                              {p.beds > 0 && (
+                                <div className="text-white">
+                                  <Bed className="w-6 h-6 mx-auto mb-1" />
+                                  <span className="text-sm font-medium">{p.beds} غرف</span>
+                                </div>
+                              )}
+                              {p.baths > 0 && (
+                                <div className="text-white">
+                                  <Bath className="w-6 h-6 mx-auto mb-1" />
+                                  <span className="text-sm font-medium">{p.baths} حمام</span>
+                                </div>
+                              )}
+                              <div className="text-white">
+                                <Maximize className="w-6 h-6 mx-auto mb-1" />
+                                <span className="text-sm font-medium">{p.area}م²</span>
+                              </div>
+                            </div>
+                            <div className="inline-flex items-center gap-2 px-6 py-3 bg-white text-blue-600 rounded-full font-bold">
+                              <span>عرض التفاصيل</span>
+                              <ArrowLeft className="w-4 h-4" />
+                            </div>
+                          </div>
                         </div>
                       </div>
-                      <div className="p-6">
-                        <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">{p.title}</h3>
-                        <div className="flex items-center gap-2 text-slate-500 text-sm mb-4">
-                          <MapPin className="w-3.5 h-3.5" />
-                          <span>{p.location}</span>
+                      
+                      {/* Content Section */}
+                      <div className="p-6 flex-1 flex flex-col">
+                        <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors duration-300 line-clamp-2">
+                          {p.title}
+                        </h3>
+                        
+                        <div className="flex items-center gap-2 text-slate-500 mb-4">
+                          <MapPin className="w-4 h-4 text-blue-500 shrink-0" />
+                          <span className="text-sm">{p.location}</span>
                         </div>
-                        <div className="flex items-center justify-between pt-4 border-t border-slate-200">
-                          <div className="flex gap-4 text-slate-400 text-sm">
-                            {p.beds > 0 && <span className="flex items-center gap-1"><Bed className="w-4 h-4" />{p.beds}</span>}
-                            {p.baths > 0 && <span className="flex items-center gap-1"><Bath className="w-4 h-4" />{p.baths}</span>}
-                            <span className="flex items-center gap-1"><Maximize className="w-4 h-4" />{p.area}م²</span>
+
+                        {/* Stats Row */}
+                        <div className="mt-auto pt-4 border-t border-slate-100">
+                          <div className="flex items-center justify-between">
+                            <div className="flex items-center gap-3 text-slate-400 text-sm">
+                              {p.beds > 0 && (
+                                <span className="flex items-center gap-1">
+                                  <Bed className="w-4 h-4" />
+                                  {p.beds}
+                                </span>
+                              )}
+                              {p.baths > 0 && (
+                                <span className="flex items-center gap-1">
+                                  <Bath className="w-4 h-4" />
+                                  {p.baths}
+                                </span>
+                              )}
+                              <span className="flex items-center gap-1">
+                                <Maximize className="w-4 h-4" />
+                                {p.area}م²
+                              </span>
+                            </div>
+                            <div className="px-4 py-2 bg-blue-50 rounded-xl">
+                              <span className="text-blue-600 font-bold text-sm">{p.price} د.ك</span>
+                            </div>
                           </div>
-                          <span className="text-blue-600 font-bold">{p.price} د.ك</span>
                         </div>
                       </div>
                     </motion.div>
@@ -133,6 +199,21 @@ export default function Properties() {
               ))}
             </AnimatePresence>
           </motion.div>
+          
+          {/* No results message */}
+          {filtered.length === 0 && (
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="text-center py-20"
+            >
+              <div className="w-20 h-20 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Search className="w-10 h-10 text-slate-400" />
+              </div>
+              <h3 className="text-xl font-bold text-slate-900 mb-2">لا توجد نتائج</h3>
+              <p className="text-slate-500">جرب تغيير الفلاتر أو البحث بكلمات مختلفة</p>
+            </motion.div>
+          )}
         </div>
       </section>
     </>

@@ -126,7 +126,7 @@
       "consulting": {
         "title": "Real Estate Consulting",
         "desc": "Specialized consulting from an expert team to help with your decisions.",
-        "features": ["Free initial consultation", "Customized plans", "Continuous follow-up"]
+        "features": ["Initial consultation", "Customized plans", "Continuous follow-up"]
       }
     },
     "inquiryLink": "Inquire Now",

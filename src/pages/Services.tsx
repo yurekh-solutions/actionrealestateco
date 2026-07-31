@@ -26,7 +26,7 @@ export default function Services() {
       {/* Hero */}
       <section className="relative h-[60vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80" alt="خدماتنا" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=70&auto=format" alt="خدماتنا" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
@@ -85,7 +85,7 @@ export default function Services() {
               هل تحتاج خدمة <span className="text-gold">مخصصة؟</span>
             </h2>
             <p className="text-slate-500 text-lg mb-10">{t('contact.form.subtitle')}</p>
-            <Link to="/contact" className="inline-flex items-center gap-2 px-10 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-full text-base font-bold transition-all duration-500 hover:shadow-2xl hover:shadow-blue-500/30">
+            <Link to="/contact" className="inline-flex items-center gap-2 px-10 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full text-base font-bold transition-all duration-500 hover:shadow-2xl hover:shadow-blue-500/30">
               <span>{t('services.ctaButton')}</span>
               <ArrowLeft className="w-4 h-4" />
             </Link>

@@ -8,8 +8,8 @@ import { Plus, X, Check, Home, MapPin, Maximize2, Bed, Bath, DollarSign } from '
 export default function CompareProperties() {
   const { t } = useTranslation()
   const [selected, setSelected] = useState([
-    { title: 'شقة فاخرة في السالمية', price: '185,000 د.ك', beds: 3, baths: 2, area: 180, location: 'السالمية', type: 'شقة', year: 2023, parking: 2, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80' },
-    { title: 'فيلا حديثة في حولي', price: '450,000 د.ك', beds: 5, baths: 4, area: 350, location: 'حولي', type: 'فيلا', year: 2022, parking: 3, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
+    { title: 'شقة فاخرة في السالمية', price: '185,000 د.ك', beds: 3, baths: 2, area: 180, location: 'السالمية', type: 'شقة', year: 2023, parking: 2, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=70&auto=format' },
+    { title: 'فيلا حديثة في حولي', price: '450,000 د.ك', beds: 5, baths: 4, area: 350, location: 'حولي', type: 'فيلا', year: 2022, parking: 3, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format' },
   ])
 
   const features = [
@@ -24,9 +24,9 @@ export default function CompareProperties() {
   ]
 
   const allProperties = [
-    { title: 'بنتهاوس في شرق', price: '580,000 د.ك', beds: 4, baths: 3, area: 280, location: 'شرق', type: 'بنتهاوس', year: 2024, parking: 2, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80' },
-    { title: 'مكتب تجاري في الشويخ', price: '320,000 د.ك', beds: 0, baths: 2, area: 200, location: 'الشويخ', type: 'تجاري', year: 2021, parking: 4, img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80' },
-    { title: 'شقة في الجابرية', price: '165,000 د.ك', beds: 2, baths: 2, area: 140, location: 'الجابرية', type: 'شقة', year: 2020, parking: 1, img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80' },
+    { title: 'بنتهاوس في شرق', price: '580,000 د.ك', beds: 4, baths: 3, area: 280, location: 'شرق', type: 'بنتهاوس', year: 2024, parking: 2, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70&auto=format' },
+    { title: 'مكتب تجاري في الشويخ', price: '320,000 د.ك', beds: 0, baths: 2, area: 200, location: 'الشويخ', type: 'تجاري', year: 2021, parking: 4, img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70&auto=format' },
+    { title: 'شقة في الجابرية', price: '165,000 د.ك', beds: 2, baths: 2, area: 140, location: 'الجابرية', type: 'شقة', year: 2020, parking: 1, img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=70&auto=format' },
   ]
 
   return (
@@ -38,7 +38,7 @@ export default function CompareProperties() {
 
       <section className="relative h-[40vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>

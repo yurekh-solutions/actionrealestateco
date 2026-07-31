@@ -11,13 +11,19 @@ export default function LeadCapture() {
   useEffect(() => {
     const timer = setTimeout(() => {
       const dismissed = sessionStorage.getItem('lead_dismissed')
-      if (!dismissed) { setShow(true); setStep(1) }
+      // Only one popup at a time site-wide
+      const popupOpen = sessionStorage.getItem('arec_popup_open')
+      if (!dismissed && !popupOpen) {
+        sessionStorage.setItem('arec_popup_open', 'lead')
+        setShow(true); setStep(1)
+      }
     }, 30000) // Show after 30 seconds
     return () => clearTimeout(timer)
   }, [])
 
   const dismiss = () => {
     sessionStorage.setItem('lead_dismissed', 'true')
+    sessionStorage.removeItem('arec_popup_open')
     setShow(false)
     setTimeout(() => setStep(0), 500)
   }
@@ -64,14 +70,14 @@ export default function LeadCapture() {
             {step === 1 && (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  احصل على استشارة عقارية مجانية من خبرائنا. نقدم لك أفضل العروض والفرص الاستثمارية في الكويت.
+                  احصل على استشارة عقارية من خبرائنا. نقدم لك أفضل العروض والفرص الاستثمارية في الكويت.
                 </p>
                 <div className="space-y-3 mb-4">
                   <div className="flex items-center gap-3 text-slate-500 text-sm"><Home className="w-4 h-4 text-blue-600" />أكثر من ٤٠٠٠ عقار متاح</div>
                   <div className="flex items-center gap-3 text-slate-500 text-sm"><DollarSign className="w-4 h-4 text-blue-600" />تمويل مرن يبدأ من ٥٪</div>
                   <div className="flex items-center gap-3 text-slate-500 text-sm"><MapPin className="w-4 h-4 text-blue-600" />أفضل المواقع في الكويت</div>
                 </div>
-                <button onClick={() => setStep(2)} className="w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-xl font-bold text-sm flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-blue-500/20 transition-all">
+                <button onClick={() => setStep(2)} className="w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl font-bold text-sm flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-blue-500/20 transition-all">
                   احصل على العرض <ArrowRight className="w-4 h-4" />
                 </button>
               </motion.div>
@@ -99,7 +105,7 @@ export default function LeadCapture() {
                   <option value="200-500" className="bg-white">٢٠٠,٠٠٠ - ٥٠٠,٠٠٠ د.ك</option>
                   <option value="500+" className="bg-white">أكثر من ٥٠٠,٠٠٠ د.ك</option>
                 </select>
-                <button type="submit" className="w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-xl font-bold text-sm hover:shadow-lg hover:shadow-blue-500/20 transition-all">
+                <button type="submit" className="w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl font-bold text-sm hover:shadow-lg hover:shadow-blue-500/20 transition-all">
                   إرسال الطلب
                 </button>
               </motion.form>

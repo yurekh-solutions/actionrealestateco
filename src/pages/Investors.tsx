@@ -8,10 +8,10 @@ import { Link } from 'react-router-dom'
 export default function Investors() {
   const { t } = useTranslation()
   const opportunities = [
-    { title: 'برج سكني في شرق العاصمة', investment: '2.5 مليون د.ك', roi: '18%', duration: '3 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
-    { title: 'مجمع تجاري في حولي', investment: '5 مليون د.ك', roi: '22%', duration: '5 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80' },
-    { title: 'فلل فاخرة في السالمية', investment: '1.8 مليون د.ك', roi: '15%', duration: '2 سنوات', status: 'قريباً', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
-    { title: 'أرض تجارية في الشويخ', investment: '3.2 مليون د.ك', roi: '25%', duration: '4 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80' },
+    { title: 'برج سكني في شرق العاصمة', investment: '2.5 مليون د.ك', roi: '18%', duration: '3 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format' },
+    { title: 'مجمع تجاري في حولي', investment: '5 مليون د.ك', roi: '22%', duration: '5 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=70&auto=format' },
+    { title: 'فلل فاخرة في السالمية', investment: '1.8 مليون د.ك', roi: '15%', duration: '2 سنوات', status: 'قريباً', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format' },
+    { title: 'أرض تجارية في الشويخ', investment: '3.2 مليون د.ك', roi: '25%', duration: '4 سنوات', status: 'متاح', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70&auto=format' },
   ]
 
   const benefits = [
@@ -30,7 +30,7 @@ export default function Investors() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>

@@ -7,10 +7,10 @@ import { Calendar, MapPin, Building, CheckCircle2 } from 'lucide-react'
 export default function Developments() {
   const { t } = useTranslation()
   const developments = [
-    { name: 'أبراج السالمية', location: 'السالمية', units: 120, completion: '2027', status: 'قيد البناء', progress: 65, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', features: ['مسبح', 'صالة رياضية', 'مواقف تحت الأرض', 'حديقة'] },
-    { name: 'فلل الشرق', location: 'شرق', units: 24, completion: '2026', status: 'اكتمل 80%', progress: 80, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', features: ['مسبح خاص', 'حديقة', 'غرفة خادمة', 'مصعد'] },
-    { name: 'مجمع حولي التجاري', location: 'حولي', units: 45, completion: '2028', status: 'قيد الإنشاء', progress: 35, img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80', features: ['محلات تجارية', 'مكاتب', 'مطاعم', 'مواقف'] },
-    { name: 'قصر الرميثية', location: 'الرميثية', units: 16, completion: '2026', status: 'قيد البناء', progress: 55, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80', features: ['تصميم فاخر', 'مسبح', 'حديقة خاصة', 'مصعد'] },
+    { name: 'أبراج السالمية', location: 'السالمية', units: 120, completion: '2027', status: 'قيد البناء', progress: 65, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format', features: ['مسبح', 'صالة رياضية', 'مواقف تحت الأرض', 'حديقة'] },
+    { name: 'فلل الشرق', location: 'شرق', units: 24, completion: '2026', status: 'اكتمل 80%', progress: 80, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format', features: ['مسبح خاص', 'حديقة', 'غرفة خادمة', 'مصعد'] },
+    { name: 'مجمع حولي التجاري', location: 'حولي', units: 45, completion: '2028', status: 'قيد الإنشاء', progress: 35, img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=70&auto=format', features: ['محلات تجارية', 'مكاتب', 'مطاعم', 'مواقف'] },
+    { name: 'قصر الرميثية', location: 'الرميثية', units: 16, completion: '2026', status: 'قيد البناء', progress: 55, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format', features: ['تصميم فاخر', 'مسبح', 'حديقة خاصة', 'مصعد'] },
   ]
 
   return (
@@ -22,7 +22,7 @@ export default function Developments() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>

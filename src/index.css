@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -17,8 +17,12 @@
 
   body {
     @apply bg-slate-50 text-slate-900 antialiased;
-    font-family: 'Tajawal', system-ui, sans-serif;
+    font-family: 'Inter', 'Tajawal', system-ui, sans-serif;
     overflow-x: hidden;
+  }
+
+  html[lang='ar'] body {
+    font-family: 'Tajawal', 'Inter', system-ui, sans-serif;
   }
 
   ::selection {
@@ -29,29 +33,48 @@
 
 @layer components {
   .glass {
-    @apply bg-white/80 backdrop-blur-2xl border border-slate-200 rounded-2xl shadow-sm;
+    @apply bg-white/90 backdrop-blur-2xl border border-white/20 rounded-2xl shadow-xl;
   }
 
   .glass-card {
-    @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm;
+    @apply bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500;
   }
 
   .glass-input {
-    @apply bg-white border border-slate-300 rounded-xl px-4 py-3 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all duration-300;
+    @apply bg-white/95 backdrop-blur-md border border-slate-300 rounded-xl px-4 py-3 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all duration-300 shadow-sm;
+  }
+
+  .card-premium {
+    @apply bg-gradient-to-br from-white to-slate-50/50 border border-slate-200/60 rounded-3xl shadow-xl hover:shadow-2xl hover:border-blue-200/50 transition-all duration-700 backdrop-blur-sm;
+  }
+
+  .card-hover-lift {
+    @apply transform hover:-translate-y-3 transition-all duration-500 ease-out;
   }
 
   .text-gold {
-    background: linear-gradient(135deg, #1a6fb5 0%, #6BA3D6 50%, #1a6fb5 100%);
+    background: linear-gradient(135deg, #1a6fb5 0%, #3b82f6 50%, #1a6fb5 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, #1a6fb5 0%, #6BA3D6 50%, #1a6fb5 100%);
+    background: linear-gradient(135deg, #1a6fb5 0%, #3b82f6 50%, #60a5fa 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+  }
+
+  .text-gradient-premium {
+    background: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 50%, #6366f1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-premium {
+    @apply bg-gradient-to-br from-blue-500 via-blue-600 to-indigo-600;
   }
 
   .section-padding {
@@ -59,23 +82,52 @@
   }
 
   .luxury-border {
-    border: 1px solid rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.2);
   }
 
   .luxury-glow {
-    box-shadow: 0 0 40px rgba(59, 130, 246, 0.08);
+    box-shadow: 0 0 60px rgba(59, 130, 246, 0.12), 0 20px 40px rgba(0, 0, 0, 0.08);
   }
 
   .gold-line {
-    @apply w-12 h-[2px] bg-gradient-to-r from-transparent via-blue-500/40 to-transparent;
+    @apply w-16 h-[3px] bg-gradient-to-r from-transparent via-blue-500 to-transparent rounded-full;
+  }
+
+  .badge-premium {
+    @apply px-4 py-2 bg-gradient-to-r from-blue-500 to-blue-600 text-white text-xs font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300;
+  }
+
+  .badge-glass {
+    @apply px-4 py-2 bg-blue-500/20 backdrop-blur-xl border border-blue-400/30 text-white text-xs font-bold rounded-full shadow-lg;
+  }
+
+  .button-primary {
+    @apply px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full font-bold shadow-lg hover:shadow-2xl hover:shadow-blue-500/30 transform hover:scale-105 transition-all duration-500;
+  }
+
+  .button-secondary {
+    @apply px-8 py-4 bg-white/10 backdrop-blur-xl border border-white/20 text-white rounded-full font-medium hover:bg-white/20 hover:border-white/30 transition-all duration-500;
+  }
+
+  .image-card {
+    @apply relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl hover:shadow-2xl transition-all duration-700 group;
+  }
+
+  .overlay-gradient {
+    @apply absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/30 to-transparent;
+  }
+
+  .overlay-gradient-strong {
+    @apply absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/50 to-transparent;
   }
 
   .font-serif {
-    font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+    font-family: 'Inter', 'Tajawal', system-ui, sans-serif;
   }
 
   .font-display {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Tajawal', system-ui, sans-serif;
+    letter-spacing: -0.02em;
   }
 
   /* Logo theming for dark backgrounds */
@@ -86,6 +138,110 @@
   .logo-dark img,
   .logo-dark svg {
     /* Natural blue logo colors */
+  }
+
+  /* Utility for hiding scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Line clamp utilities */
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .line-clamp-3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+
+  /* Image loading optimization */
+  img[loading="lazy"] {
+    background: linear-gradient(110deg, #f1f5f9 8%, #e2e8f0 18%, #f1f5f9 33%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s linear infinite;
+  }
+
+  /* ─── Premium section backgrounds ─── */
+  .bg-dots {
+    background-image: radial-gradient(rgba(59, 130, 246, 0.12) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .bg-grid-dark {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .orb {
+    @apply absolute rounded-full pointer-events-none blur-3xl;
+  }
+
+  .orb-blue {
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.18) 0%, transparent 70%);
+  }
+
+  .orb-indigo {
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.14) 0%, transparent 70%);
+  }
+
+  /* ─── Premium card accents ─── */
+  .card-accent {
+    @apply relative overflow-hidden;
+  }
+
+  .card-accent::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .card-accent:hover::before {
+    opacity: 1;
+  }
+
+  .card-shine {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card-shine::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.35) 50%, transparent 60%);
+    transform: translateX(-120%);
+    transition: transform 0.9s ease;
+    pointer-events: none;
+  }
+
+  .card-shine:hover::after {
+    transform: translateX(120%);
   }
 }
 
@@ -147,6 +303,10 @@
 
 .animate-scroll {
   animation: scroll 40s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
 }
 
 .animate-shimmer {

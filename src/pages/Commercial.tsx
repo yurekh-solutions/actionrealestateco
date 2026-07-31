@@ -8,12 +8,12 @@ import { Link } from 'react-router-dom'
 export default function Commercial() {
   const { t } = useTranslation()
   const properties = [
-    { title: 'مكتب فاخر في أبراج الكويت', price: '450,000 د.ك', area: 250, location: 'شرق', type: 'مكتب', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80' },
-    { title: 'محل تجاري في مجمع تجاري', price: '280,000 د.ك', area: 120, location: 'حولي', type: 'محل', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=80' },
-    { title: 'مستودع في المنطقة الحرة', price: '380,000 د.ك', area: 500, location: 'الشويخ', type: 'مستودع', img: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&q=80' },
-    { title: 'معرض تجاري على شارع رئيسي', price: '650,000 د.ك', area: 300, location: 'السالمية', type: 'معرض', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80' },
-    { title: 'مطعم جاهز للتشغيل', price: '180,000 د.ك', area: 150, location: 'الشعب', type: 'مطعم', img: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80' },
-    { title: 'عيادة طبية مجهزة', price: '220,000 د.ك', area: 180, location: 'الجابرية', type: 'عيادة', img: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80' },
+    { title: 'مكتب فاخر في أبراج الكويت', price: '450,000 د.ك', area: 250, location: 'شرق', type: 'مكتب', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format' },
+    { title: 'محل تجاري في مجمع تجاري', price: '280,000 د.ك', area: 120, location: 'حولي', type: 'محل', img: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=70&auto=format' },
+    { title: 'مستودع في المنطقة الحرة', price: '380,000 د.ك', area: 500, location: 'الشويخ', type: 'مستودع', img: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&q=70&auto=format' },
+    { title: 'معرض تجاري على شارع رئيسي', price: '650,000 د.ك', area: 300, location: 'السالمية', type: 'معرض', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70&auto=format' },
+    { title: 'مطعم جاهز للتشغيل', price: '180,000 د.ك', area: 150, location: 'الشعب', type: 'مطعم', img: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=70&auto=format' },
+    { title: 'عيادة طبية مجهزة', price: '220,000 د.ك', area: 180, location: 'الجابرية', type: 'عيادة', img: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=70&auto=format' },
   ]
 
   return (
@@ -25,7 +25,7 @@ export default function Commercial() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
@@ -61,7 +61,7 @@ export default function Commercial() {
                     </div>
                     <div className="flex items-center justify-between">
                       <p className="text-blue-600 font-bold">{p.price}</p>
-                      <Link to={`/properties/${i + 1}`} className="text-blue-600 text-sm hover:underline">التفاصيل ←</Link>
+                      <Link to={`/properties/${i + 1}`} className="inline-flex items-center gap-2 text-blue-600 text-sm font-bold hover:text-blue-700 transition-colors group"><span>التفاصيل</span><ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" /></Link>
                     </div>
                   </div>
                 </motion.div>

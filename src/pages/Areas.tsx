@@ -8,15 +8,15 @@ import { MapPin, Building2 } from 'lucide-react'
 export default function Areas() {
   const { t } = useTranslation()
   const areas = [
-    { name: 'السالمية', properties: 45, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80' },
-    { name: 'حولي', properties: 38, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80' },
-    { name: 'شرق', properties: 52, img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80' },
-    { name: 'المسيلة', properties: 28, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80' },
-    { name: 'بيان', properties: 35, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80' },
-    { name: 'حطين', properties: 30, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80' },
-    { name: 'الجابرية', properties: 25, img: 'https://images.unsplash.com/photo-1600566753190-58f6a4a6ae?w=800&q=80' },
-    { name: 'الفروانية', properties: 42, img: 'https://images.unsplash.com/photo-1600585154526-990dced4e0d4?w=800&q=80' },
-    { name: 'الأحمدي', properties: 20, img: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80' },
+    { name: 'السالمية', properties: 45, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=70&auto=format' },
+    { name: 'حولي', properties: 38, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format' },
+    { name: 'شرق', properties: 52, img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=70&auto=format' },
+    { name: 'المسيلة', properties: 28, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format' },
+    { name: 'بيان', properties: 35, img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=70&auto=format' },
+    { name: 'حطين', properties: 30, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=70&auto=format' },
+    { name: 'الجابرية', properties: 25, img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=70&auto=format' },
+    { name: 'الفروانية', properties: 42, img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=70&auto=format' },
+    { name: 'الأحمدي', properties: 20, img: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=700&q=70&auto=format' },
   ]
 
   return (
@@ -28,7 +28,7 @@ export default function Areas() {
 
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-50 via-black/30 to-transparent" />
         </div>

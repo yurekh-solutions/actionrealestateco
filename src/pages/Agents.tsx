@@ -8,12 +8,12 @@ import { Link } from 'react-router-dom'
 export default function Agents() {
   const { t } = useTranslation()
   const agents = [
-    { name: 'محمد العلي', role: 'مدير مبيعات أول', area: 'السالمية', deals: 156, rating: 4.9, img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80', specialty: 'فلل وشقق فاخرة' },
-    { name: 'فاطمة السالم', role: 'مستشارة عقارية', area: 'حولي', deals: 132, rating: 4.8, img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80', specialty: 'عقارات تجارية' },
-    { name: 'خالد الرشيدي', role: 'مستشار استثماري', area: 'شرق', deals: 98, rating: 4.9, img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80', specialty: 'استثمارات عقارية' },
-    { name: 'نورة العتيبي', role: 'مديرة مبيعات', area: 'الجابرية', deals: 145, rating: 4.7, img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80', specialty: 'عقارات سكنية' },
-    { name: 'أحمد المطيري', role: 'مستشار عقاري', area: 'الشويخ', deals: 87, rating: 4.8, img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80', specialty: 'أراضي ومشاريع' },
-    { name: 'سارة الأحمد', role: 'مستشارة تسويق', area: 'الرميثية', deals: 110, rating: 4.6, img: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&q=80', specialty: 'تسويق عقاري' },
+    { name: 'محمد العلي', role: 'مدير مبيعات أول', area: 'السالمية', deals: 156, rating: 4.9, img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=70&auto=format', specialty: 'فلل وشقق فاخرة' },
+    { name: 'فاطمة السالم', role: 'مستشارة عقارية', area: 'حولي', deals: 132, rating: 4.8, img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=70&auto=format', specialty: 'عقارات تجارية' },
+    { name: 'خالد الرشيدي', role: 'مستشار استثماري', area: 'شرق', deals: 98, rating: 4.9, img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=70&auto=format', specialty: 'استثمارات عقارية' },
+    { name: 'نورة العتيبي', role: 'مديرة مبيعات', area: 'الجابرية', deals: 145, rating: 4.7, img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=70&auto=format', specialty: 'عقارات سكنية' },
+    { name: 'أحمد المطيري', role: 'مستشار عقاري', area: 'الشويخ', deals: 87, rating: 4.8, img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=70&auto=format', specialty: 'أراضي ومشاريع' },
+    { name: 'سارة الأحمد', role: 'مستشارة تسويق', area: 'الرميثية', deals: 110, rating: 4.6, img: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&q=70&auto=format', specialty: 'تسويق عقاري' },
   ]
 
   return (
@@ -25,7 +25,7 @@ export default function Agents() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1600880292203-757bb92b4b73?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1600880292203-757bb92b4b73?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>

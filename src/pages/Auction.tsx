@@ -7,17 +7,17 @@ import { Gavel, Clock, DollarSign, MapPin, Calendar } from 'lucide-react'
 export default function Auction() {
   const { t } = useTranslation()
   const auctions = [
-    { title: 'شقة في السالمية', startPrice: '85,000 د.ك', currentBid: '92,000 د.ك', bids: 12, endDate: '20 يونيو 2026', location: 'السالمية', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80', status: 'جاري' },
-    { title: 'فيلا في الرميثية', startPrice: '320,000 د.ك', currentBid: '345,000 د.ك', bids: 8, endDate: '22 يونيو 2026', location: 'الرميثية', img: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80', status: 'جاري' },
-    { title: 'مكتب في حولي', startPrice: '150,000 د.ك', currentBid: '0 د.ك', bids: 0, endDate: '25 يونيو 2026', location: 'حولي', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80', status: 'قادم' },
-    { title: 'أرض في صباح السالم', startPrice: '180,000 د.ك', currentBid: '0 د.ك', bids: 0, endDate: '28 يونيو 2026', location: 'صباح السالم', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80', status: 'قادم' },
+    { title: 'شقة في السالمية', startPrice: '85,000 د.ك', currentBid: '92,000 د.ك', bids: 12, endDate: '20 يونيو 2026', location: 'السالمية', img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=70&auto=format', status: 'جاري' },
+    { title: 'فيلا في الرميثية', startPrice: '320,000 د.ك', currentBid: '345,000 د.ك', bids: 8, endDate: '22 يونيو 2026', location: 'الرميثية', img: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70&auto=format', status: 'جاري' },
+    { title: 'مكتب في حولي', startPrice: '150,000 د.ك', currentBid: '0 د.ك', bids: 0, endDate: '25 يونيو 2026', location: 'حولي', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70&auto=format', status: 'قادم' },
+    { title: 'أرض في صباح السالم', startPrice: '180,000 د.ك', currentBid: '0 د.ك', bids: 0, endDate: '28 يونيو 2026', location: 'صباح السالم', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70&auto=format', status: 'قادم' },
   ]
 
   return (
     <>
       <Helmet><title>المزادات العقارية | أكشن للعقارات</title><meta name="description" content="مزادات عقارية حية بأفضل الأسعار" /></Helmet>
       <section className="relative h-[55vh] flex items-end overflow-hidden">
-        <div className="absolute inset-0"><video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
+        <div className="absolute inset-0"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
             <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><span className="text-blue-600 text-xs font-bold tracking-[0.3em] uppercase">المزادات</span></div>
@@ -49,7 +49,7 @@ export default function Auction() {
                       <span className="flex items-center gap-1"><Calendar className="w-3 h-3" />{a.endDate}</span>
                       <span className="flex items-center gap-1"><DollarSign className="w-3 h-3" />{a.bids} عرض</span>
                     </div>
-                    <button className="w-full py-2.5 bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-xl font-bold hover:shadow-lg hover:shadow-blue-500/20 transition-all">
+                    <button className="w-full py-2.5 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl font-bold hover:shadow-lg hover:shadow-blue-500/20 transition-all">
                       {a.status === 'جاري' ? 'قدّم عرضك' : 'سجّل للتنبيه'}
                     </button>
                   </div>

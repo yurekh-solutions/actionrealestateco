@@ -8,12 +8,12 @@ import { Link } from 'react-router-dom'
 export default function LandForSale() {
   const { t } = useTranslation()
   const lands = [
-    { title: 'أرض سكنية في صباح السالم', price: '250,000 د.ك', area: 600, location: 'صباح السالم', zone: 'سكني أ', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80' },
-    { title: 'أرض تجارية في الشويخ', price: '800,000 د.ك', area: 1000, location: 'الشويخ', zone: 'تجاري', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80' },
-    { title: 'أرض استثمارية في جنوب السرة', price: '350,000 د.ك', area: 800, location: 'جنوب السرة', zone: 'استثماري', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80' },
-    { title: 'أرض سكنية في غرب عبدالله السالم', price: '420,000 د.ك', area: 500, location: 'عبدالله السالم', zone: 'سكني ب', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80' },
-    { title: 'أرض صناعية في أمغرة', price: '600,000 د.ك', area: 2000, location: 'أمغرة', zone: 'صناعي', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80' },
-    { title: 'أرض سكنية في صباح الناصر', price: '280,000 د.ك', area: 650, location: 'صباح الناصر', zone: 'سكني أ', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80' },
+    { title: 'أرض سكنية في صباح السالم', price: '250,000 د.ك', area: 600, location: 'صباح السالم', zone: 'سكني أ', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70&auto=format' },
+    { title: 'أرض تجارية في الشويخ', price: '800,000 د.ك', area: 1000, location: 'الشويخ', zone: 'تجاري', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=70&auto=format' },
+    { title: 'أرض استثمارية في جنوب السرة', price: '350,000 د.ك', area: 800, location: 'جنوب السرة', zone: 'استثماري', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70&auto=format' },
+    { title: 'أرض سكنية في غرب عبدالله السالم', price: '420,000 د.ك', area: 500, location: 'عبدالله السالم', zone: 'سكني ب', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=70&auto=format' },
+    { title: 'أرض صناعية في أمغرة', price: '600,000 د.ك', area: 2000, location: 'أمغرة', zone: 'صناعي', img: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70&auto=format' },
+    { title: 'أرض سكنية في صباح الناصر', price: '280,000 د.ك', area: 650, location: 'صباح الناصر', zone: 'سكني أ', img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=70&auto=format' },
   ]
 
   return (
@@ -25,7 +25,7 @@ export default function LandForSale() {
 
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" poster="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80"><source src="https://videos.pexels.com/video-files/37471277/37471277-uhd_2560_1440_25fps.mp4" type="video/mp4" /></video><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80" alt="" className="absolute inset-0 w-full h-full object-cover opacity-0" />
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-slate-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
