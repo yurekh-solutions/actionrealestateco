@@ -140,7 +140,7 @@ export default function Navbar() {
 
         {/* CTA + Language Toggle */}
         <div className="hidden lg:flex items-center gap-3">
-          <button onClick={toggleLanguage} className="flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-sm font-medium hover:bg-blue-50 hover:border-blue-200 hover:text-blue-600 transition-all duration-300">
+          <button onClick={toggleLanguage} data-no-translate className="flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-sm font-medium hover:bg-blue-50 hover:border-blue-200 hover:text-blue-600 transition-all duration-300">
             <Globe size={14} /><span>{isRTL ? 'EN' : 'عربي'}</span>
           </button>
           <Link to="/login" className="px-5 py-2.5 rounded-full border border-blue-500/30 text-blue-600 text-sm font-bold hover:bg-blue-50 transition-all duration-300">
@@ -178,7 +178,7 @@ export default function Navbar() {
                 </motion.div>
               ))}
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }} className="pt-4 flex gap-3">
-                <button onClick={toggleLanguage} className="flex-1 flex items-center justify-center gap-2 py-3 bg-slate-100 border border-slate-200 rounded-xl text-sm font-medium text-slate-600">
+                <button onClick={toggleLanguage} data-no-translate className="flex-1 flex items-center justify-center gap-2 py-3 bg-slate-100 border border-slate-200 rounded-xl text-sm font-medium text-slate-600">
                   <Globe size={14} />{isRTL ? 'English' : 'عربي'}
                 </button>
                 <Link to="/login" onClick={() => setIsOpen(false)} className="flex-1 text-center py-3 border border-blue-500/30 text-blue-600 rounded-xl text-sm font-bold">
