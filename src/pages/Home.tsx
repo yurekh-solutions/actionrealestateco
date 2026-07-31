@@ -53,7 +53,7 @@ function Hero() {
         >
           <source src="/hero.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-slate-900/25" />
+        <div className="absolute inset-0 bg-slate-900/25" /><div className="aurora" />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-900/20 via-slate-900/5 to-slate-900/30" />
         <div className="absolute inset-0 bg-gradient-to-r from-blue-950/10 via-transparent to-blue-950/5" />
       </motion.div>
@@ -632,7 +632,7 @@ function PortfolioSection() {
               </div>
 
               {/* Hover overlay */}
-              <div className="absolute inset-0 bg-blue-600/90 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
+              <div className="absolute inset-0 bg-slate-900/40 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 flex items-center justify-center pointer-events-none">
                 <div className="text-center">
                   <div className="inline-flex items-center gap-2 px-6 py-3 bg-white text-blue-600 rounded-full font-bold shadow-xl">
                     <span>استكشف المشاريع</span>

@@ -89,9 +89,10 @@ export default function Navbar() {
       animate={{ y: 0 }}
       transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ${
-        scrolled ? 'py-3 bg-white/90 backdrop-blur-2xl border-b border-slate-200 shadow-sm' : 'py-5 bg-white/80 backdrop-blur-xl border-b border-slate-200/50'
+        scrolled ? 'py-3 bg-white/85 backdrop-blur-2xl border-b border-slate-200/80 shadow-lg shadow-slate-900/5' : 'py-5 bg-white/70 backdrop-blur-xl border-b border-transparent'
       }`}
     >
+      <div className={`absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-blue-500 to-transparent transition-opacity duration-700 ${scrolled ? 'opacity-100' : 'opacity-0'}`} />
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
           <div className="logo-dark"><img src="/arec-logo.png" alt="AREC" className="h-10 md:h-12 w-auto transition-transform duration-500 group-hover:scale-105" /></div>
@@ -117,7 +118,7 @@ export default function Navbar() {
               <AnimatePresence>
                 {activeDropdown === menu.key && (
                   <motion.div initial={{ opacity: 0, y: 10, scale: 0.95 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 10, scale: 0.95 }} transition={{ duration: 0.2 }}
-                    className="absolute top-full mt-2 right-0 min-w-[260px] bg-white/95 backdrop-blur-2xl border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/50 overflow-hidden"
+                    className="absolute top-full mt-2 right-0 min-w-[260px] bg-white/95 backdrop-blur-2xl border-gradient rounded-2xl shadow-2xl shadow-blue-500/10 overflow-hidden"
                   >
                     <div className="p-2">
                       {menu.items.map((item) => (

@@ -43,7 +43,7 @@ export default function Projects() {
       <section className="relative h-[60vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=70&auto=format" alt="مشاريعنا" className="absolute inset-0 w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-slate-900/25" />
+          <div className="absolute inset-0 bg-slate-900/25" /><div className="aurora" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
@@ -132,7 +132,7 @@ export default function Projects() {
                       </div>
 
                       {/* Hover overlay */}
-                      <div className="absolute inset-0 bg-blue-600/90 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
+                      <div className="absolute inset-0 bg-slate-900/40 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 flex items-center justify-center pointer-events-none">
                         <div className="text-center px-6">
                           <div className="inline-flex items-center gap-2 px-6 py-3 bg-white text-blue-600 rounded-full font-bold shadow-xl">
                             <span>استكشف المشروع</span>

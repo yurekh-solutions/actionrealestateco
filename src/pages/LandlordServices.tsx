@@ -27,7 +27,7 @@ export default function LandlordServices() {
     <>
       <Helmet><title>خدمات المالكين | أكشن للعقارات</title><meta name="description" content="خدمات متكاملة لأصحاب العقارات" /></Helmet>
       <section className="relative h-[50vh] flex items-end overflow-hidden">
-        <div className="absolute inset-0"><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-slate-900/25" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
+        <div className="absolute inset-0"><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-slate-900/25" /><div className="aurora" /><div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" /></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
             <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><span className="text-blue-600 text-xs font-bold tracking-[0.3em] uppercase">خدمات المالكين</span></div>

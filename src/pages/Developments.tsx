@@ -23,7 +23,7 @@ export default function Developments() {
       <section className="relative h-[55vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=70&auto=format" alt="" className="absolute inset-0 w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-slate-900/25" />
+          <div className="absolute inset-0 bg-slate-900/25" /><div className="aurora" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">

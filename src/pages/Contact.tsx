@@ -35,7 +35,7 @@ export default function Contact() {
       <section className="relative h-[50vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=70&auto=format" alt="تواصل معنا" className="absolute inset-0 w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-slate-900/25" />
+          <div className="absolute inset-0 bg-slate-900/25" /><div className="aurora" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 pb-16">
